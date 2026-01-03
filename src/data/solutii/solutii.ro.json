@@ -1,0 +1,193 @@
+{
+  "title": "Soluții Danube",
+
+  "blue-wash": {
+    "name": "Blue Wash",
+    "slug_local": "blue-wash",
+    "short": "Soluție completă și modulară pentru lansarea rapidă a unei spălătorii self-service.",
+    "long": "Blue Wash este soluția Danube pentru antreprenori care vor să deschidă rapid o spălătorie self-service modernă, eficientă energetic și complet digitalizată. Include echipamente profesionale, opțiuni de plată integrate, conectivitate IoT și un sistem avansat de management al operațiunilor.",
+    "benefits": [
+      "Implementare rapidă în orice tip de locație",
+      "Echipamente profesionale cu durată mare de viață",
+      "Consum redus de apă, energie și detergenți",
+      "Design modular adaptabil oricărui spațiu",
+      "Sisteme de plată multiple (card, monede, token, aplicație)",
+      "Monitorizare online și statistici în timp real"
+    ],
+    "hero": "/images/solutii/blue-wash/bluewash_03.jpg",
+    "heroVideo": "/videos/solutii/blue-wash.mp4",
+    "images": [
+      "/images/solutii/blue-wash/bluewash_01.jpg",
+      "/images/solutii/blue-wash/02.jpg",
+      "/images/solutii/blue-wash/03.jpg"
+    ],
+     "recommended_tags": ["self-service", "hoteluri"],
+     "case_study_tags": ["self-service"],
+
+    "requirements": {
+      "water": "3/4 inch, min 2 bar",
+      "electric": "380V, trifazic, 25A",
+      "drain": "Ø 50mm",
+      "space": "Minim 18 m²"
+    },
+
+    "audience": [
+      "Antreprenori",
+      "Campusuri universitare",
+      "Stații PECO",
+      "Cartiere rezidențiale"
+    ]
+  },
+
+  "blue-washbox": {
+    "name": "Blue WashBox",
+    "slug_local": "blue-washbox",
+    "short": "Spălătorie modulară construită în container, perfectă pentru locații fără spațiu interior.",
+    "long": "Blue WashBox este o spălătorie completă livrată într-un container pregătit pentru utilizare imediată. Ideală pentru campinguri, stații PECO, campusuri, zone turistice, parcări mari sau proiecte temporare. Nu necesită amenajări majore și poate fi relocată oricând.",
+    "benefits": [
+      "Instalare ultra-rapidă — plug & play",
+      "Mobilă și relocabilă în funcție de necesități",
+      "Echipamente profesionale industriale integrate",
+      "Ideală pentru zone fără spații comerciale disponibile",
+      "Design compact și rezistent la condiții meteo",
+      "Costuri predictibile și mentenanță minimă"
+    ],
+    "hero": "/images/solutii/blue-washbox/hero.jpg",
+    "heroVideo": "/videos/solutii/blue-washbox.mp4",   
+    "images": [
+      "/images/solutii/blue-washbox/01.jpg",
+      "/images/solutii/blue-washbox/02.jpg",
+      "/images/solutii/blue-washbox/03.jpg"
+    ],
+    "recommended_tags": ["self-service", "hoteluri"],  
+    "case_study_tags": ["self-service"],               
+
+    "requirements": {                                 
+      "water": "3/4 inch, min 2 bar",
+      "electric": "380V, trifazic, 25A",
+      "drain": "Ø 50mm",
+      "space": "Minim 18 m²"
+    },
+
+    "audience": [                                      
+      "Antreprenori",
+      "Campusuri universitare",
+      "Stații PECO",
+      "Cartiere rezidențiale"
+    ]
+  },
+
+  "blue-corner": {
+    "name": "Blue Corner",
+    "slug_local": "blue-corner",
+    "short": "Soluție compactă self-service pentru spații mici, perfectă pentru benzinării și apart-hoteluri.",
+    "long": "Blue Corner este proiectat pentru locații cu spațiu redus, dar care au nevoie de o soluție profesională de spălare și uscare. Perfect pentru apart-hoteluri, benzinării, campusuri, clădiri rezidențiale și zone cu trafic ridicat.",
+    "benefits": [
+      "Instalare rapidă fără lucrări complexe",
+      "Ocupa minimă de spațiu",
+      "Costuri operaționale reduse",
+      "Ideal pentru locații cu utilizatori multipli",
+      "Sistem de plată self-service integrat",
+      "Echipamente profesionale Danube, durabile"
+    ],
+    "hero": "/images/solutii/blue-corner/hero.jpg",
+    "heroVideo": "/videos/solutii/blue-corner.mp4",   
+    "images": [
+      "/images/solutii/blue-corner/01.jpg",
+      "/images/solutii/blue-corner/02.jpg",
+      "/images/solutii/blue-corner/03.jpg"
+    ],
+    "recommended_tags": ["self-service", "hoteluri"],  
+    "case_study_tags": ["self-service"],               
+
+    "requirements": {                                  
+      "water": "3/4 inch, min 2 bar",
+      "electric": "380V, trifazic, 25A",
+      "drain": "Ø 50mm",
+      "space": "Minim 18 m²"
+    },
+
+    "audience": [                                      
+      "Antreprenori",
+      "Campusuri universitare",
+      "Stații PECO",
+      "Cartiere rezidențiale"
+    ]
+  },
+
+  "wet-cleaning": {
+    "name": "Wet Cleaning",
+    "slug_local": "wet-cleaning",
+    "short": "Sistem profesional de curățare umedă pentru textile delicate – alternativa ecologică la curățătoria chimică.",
+    "long": "Tehnologia Wet Cleaning permite curățarea hainelor delicate folosind apă și detergenți biodegradabili, fără solvenți chimici. Este soluția modernă pentru curățătorii premium care vor performanță superioară și un impact redus asupra mediului.",
+    "benefits": [
+      "Ecologic – fără solvenți și fără mirosuri toxice",
+      "Rezultate premium pentru textile delicate",
+      "Consum redus de apă și energie",
+      "Uscare controlată și protectivă",
+      "Procesare rapidă pentru fluxuri mari",
+      "Ideal pentru curățătorii moderne și hoteluri"
+    ],
+    "hero": "/images/solutii/wet-cleaning/hero.jpg",
+    "heroVideo": "/videos/solutii/wet-cleaning.mp4",   
+    "images": [
+      "/images/solutii/wet-cleaning/01.jpg",
+      "/images/solutii/wet-cleaning/02.jpg",
+      "/images/solutii/wet-cleaning/03.jpg"
+    ],
+    "recommended_tags": ["self-service", "hoteluri"],  
+    "case_study_tags": ["self-service"],               
+
+    "requirements": {                                  
+      "water": "3/4 inch, min 2 bar",
+      "electric": "380V, trifazic, 25A",
+      "drain": "Ø 50mm",
+      "space": "Minim 18 m²"
+    },
+
+    "audience": [                                      
+      "Antreprenori",
+      "Campusuri universitare",
+      "Stații PECO",
+      "Cartiere rezidențiale"
+    ]
+  },
+
+  "clean-rooms": {
+    "name": "Clean Rooms",
+    "slug_local": "clean-rooms",
+    "short": "Echipamente dedicate spațiilor sterile – farmaceutic, medical, laboratoare și industria high-tech.",
+    "long": "Soluțiile Danube pentru Clean Rooms sunt proiectate pentru zone unde igiena totală, trasabilitatea și separarea circuitelor murdar-curat sunt obligatorii. Echipamentele cu barieră sanitară garantează un nivel maxim de siguranță microbiologică.",
+    "benefits": [
+      "Barieră sanitară pentru prevenirea contaminării",
+      "Trasabilitate complet digitală",
+      "Respectă standardele medicale internaționale",
+      "Consum optimizat și durabilitate ridicată",
+      "Conectivitate IoT și control complet",
+      "Ideal pentru spitale, clinici, laboratoare și industria farmaceutică"
+    ],
+    "hero": "/images/solutii/clean-rooms/hero.jpg",
+    "heroVideo": "/videos/solutii/clean-rooms.mp4",   
+    "images": [
+      "/images/solutii/clean-rooms/01.jpg",
+      "/images/solutii/clean-rooms/02.jpg",
+      "/images/solutii/clean-rooms/03.jpg"
+    ],
+    "recommended_tags": ["self-service", "hoteluri"],  
+    "case_study_tags": ["self-service"],               
+
+    "requirements": {                                  
+      "water": "3/4 inch, min 2 bar",
+      "electric": "380V, trifazic, 25A",
+      "drain": "Ø 50mm",
+      "space": "Minim 18 m²"
+    },
+
+    "audience": [                                      
+      "Antreprenori",
+      "Campusuri universitare",
+      "Stații PECO",
+      "Cartiere rezidențiale"
+    ]
+  }
+}

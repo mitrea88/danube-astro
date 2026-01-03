@@ -1,0 +1,382 @@
+[
+  {
+    "slug": "danube-pro-xl",
+    "category": "professional-equipment",
+    "categoryName": {
+      "ro": "Echipamente Profesionale",
+      "bg": "Професионално оборудване",
+      "hu": "Professzionális berendezések",
+      "ua": "Професійне обладнання"
+    },
+    "subcategory": "professional-dryers",
+    "subcategoryName": {
+      "ro": "Uscătoare profesionale",
+      "bg": "Професионални сушилни",
+      "hu": "Professzionális szárítógépek",
+      "ua": "Професійні сушарки"
+    },
+    "sector": ["spitale", "hoteluri"],
+    "price": "4200 €",
+    "image": "/images/products/danube-pro-xl.jpg",
+    "name": {
+      "ro": "Danube PRO XL",
+      "bg": "Danube PRO XL",
+      "hu": "Danube PRO XL",
+      "ua": "Danube PRO XL"
+    },
+    "shortDesc": {
+      "ro": "Uscător profesional de mare capacitate, cu eficiență energetică ridicată.",
+      "bg": "Професионална сушилня с голям капацитет и висока енергийна ефективност.",
+      "hu": "Nagy kapacitású, energiatakarékos professzionális szárítógép.",
+      "ua": "Професійна сушарка великої ємності з високою енергоефективністю."
+    },
+    "longDesc": {
+      "ro": "Model robust, destinat utilizării intense, cu control electronic al temperaturii și consum redus de energie.",
+      "bg": "Здрав модел, предназначен за интензивна употреба, с електронен контрол на температурата и нисък разход на енергия.",
+      "hu": "Masszív, intenzív használatra tervezett modell elektronikus hőmérséklet-szabályzással és alacsony energiafogyasztással.",
+      "ua": "Міцна модель для інтенсивного використання з електронним контролем температури та низьким енергоспоживанням."
+    }
+  },
+  {
+    "slug": "danube-eco-500",
+    "category": "professional-equipment",
+    "categoryName": {
+      "ro": "Echipamente Profesionale",
+      "bg": "Професионално оборудване",
+      "hu": "Professzionális berendezések",
+      "ua": "Професійне обладнання"
+    },
+    "subcategory": "professional-washers",
+    "subcategoryName": {
+      "ro": "Mașini de spălat profesionale",
+      "bg": "Професионални перални машини",
+      "hu": "Professzionális mosógépek",
+      "ua": "Професійні пральні машини"
+    },
+    "sector": ["self-service", "hoteluri"],
+    "price": "3100 €",
+    "image": "/images/products/danube-eco-500.jpg",
+    "name": {
+      "ro": "Danube ECO 500",
+      "bg": "Danube ECO 500",
+      "hu": "Danube ECO 500",
+      "ua": "Danube ECO 500"
+    },
+    "shortDesc": {
+      "ro": "Mașină de spălat profesională cu consum redus de apă și energie.",
+      "bg": "Професионална пералня с нисък разход на вода и енергия.",
+      "hu": "Professzionális mosógép alacsony víz- és energiafogyasztással.",
+      "ua": "Професійна пральна машина з низьким споживанням води й енергії."
+    },
+    "longDesc": {
+      "ro": "Model compact și economic, dotat cu panou de control electronic și tambur din inox.",
+      "bg": "Компактен и икономичен модел с електронен контролен панел и барабан от неръждаема стомана.",
+      "hu": "Kompakt és gazdaságos modell elektronikus vezérlőpanellel és rozsdamentes acél dobbal.",
+      "ua": "Компактна та економічна модель з електронною панеллю керування та барабаном із нержавіючої сталі."
+    }
+  },
+  {
+    "slug": "danube-industrial-wash-90",
+    "category": "industrial-equipment",
+    "categoryName": {
+      "ro": "Echipamente Industriale",
+      "bg": "Индустриално оборудване",
+      "hu": "Ipari berendezések",
+      "ua": "Промислове обладнання"
+    },
+    "subcategory": "industrial-washers",
+    "subcategoryName": {
+      "ro": "Mașini de spălat industriale",
+      "bg": "Индустриални перални машини",
+      "hu": "Ipari mosógépek",
+      "ua": "Промислові пральні машини"
+    },
+    "sector": ["spitale", "industriale"],
+    "price": "8700 €",
+    "image": "/images/products/danube-industrial-wash-90.jpg",
+    "name": {
+      "ro": "Danube Industrial Wash 90",
+      "bg": "Danube Industrial Wash 90",
+      "hu": "Danube Industrial Wash 90",
+      "ua": "Danube Industrial Wash 90"
+    },
+    "shortDesc": {
+      "ro": "Mașină de spălat industrială pentru fluxuri mari de producție.",
+      "bg": "Индустриална пералня за големи производствени натоварвания.",
+      "hu": "Ipari mosógép nagy volumenű folyamathoz.",
+      "ua": "Промислова пральна машина для великих виробничих потоків."
+    },
+    "longDesc": {
+      "ro": "Capacitate 90 kg, structură din oțel inoxidabil, sistem automat de dozare detergent.",
+      "bg": "Капацитет 90 кг, неръждаема конструкция и автоматична система за дозиране на препарат.",
+      "hu": "90 kg kapacitás, rozsdamentes acél szerkezet és automata adagolórendszer.",
+      "ua": "Ємність 90 кг, нержавіюча конструкція та автоматична система дозування."
+    }
+  },
+  {
+    "slug": "danube-barrier-120",
+    "category": "industrial-equipment",
+    "categoryName": {
+      "ro": "Echipamente Industriale",
+      "bg": "Индустриално оборудване",
+      "hu": "Ipari berendezések",
+      "ua": "Промислове обладнання"
+    },
+    "subcategory": "barrier-washers",
+    "subcategoryName": {
+      "ro": "Mașini cu barieră igienică",
+      "bg": "Перални машини с хигиенна бариера",
+      "hu": "Higiéniai gátas mosógépek",
+      "ua": "Пральні машини з гігієнічним бар'єром"
+    },
+    "sector": ["spitale", "clinici"],
+    "price": "12500 €",
+    "image": "/images/products/danube-barrier-120.jpg",
+    "name": {
+      "ro": "Danube Barrier 120",
+      "bg": "Danube Barrier 120",
+      "hu": "Danube Barrier 120",
+      "ua": "Danube Barrier 120"
+    },
+    "shortDesc": {
+      "ro": "Mașină industrială cu barieră igienică pentru fluxuri medicale.",
+      "bg": "Индустриална пералня с хигиенна бариера за медицински помещения.",
+      "hu": "Ipari mosógép higiéniai gáttal orvosi felhasználásra.",
+      "ua": "Промислова пральна машина з гігієнічним бар'єром для медичних закладів."
+    },
+    "longDesc": {
+      "ro": "Asigură separarea completă a circuitului de rufe curate și murdare, conform normelor EN14065.",
+      "bg": "Осигурява пълно разделяне на чисти и замърсени текстили, съгласно EN14065.",
+      "hu": "Teljes elkülönítést biztosít a tiszta és szennyezett textíliák között az EN14065 szerint.",
+      "ua": "Забезпечує повне розділення чистих і забруднених речей згідно EN14065."
+    }
+  },
+  {
+    "slug": "danube-aquabac",
+    "category": "industrial-equipment",
+    "categoryName": {
+      "ro": "Echipamente Industriale",
+      "bg": "Индустриално оборудване",
+      "hu": "Ipari berendezések",
+      "ua": "Промислове обладнання"
+    },
+    "subcategory": "water-recovery-systems",
+    "subcategoryName": {
+      "ro": "Sisteme de recuperare apă (Danube Aquabac)",
+      "bg": "Системи за възстановяване на вода (Danube Aquabac)",
+      "hu": "Vízvisszanyerő rendszerek (Danube Aquabac)",
+      "ua": "Системи відновлення води (Danube Aquabac)"
+    },
+    "sector": ["industriale", "eco"],
+    "price": "5900 €",
+    "image": "/images/products/danube-aquabac.jpg",
+    "name": {
+      "ro": "Danube Aquabac",
+      "bg": "Danube Aquabac",
+      "hu": "Danube Aquabac",
+      "ua": "Danube Aquabac"
+    },
+    "shortDesc": {
+      "ro": "Sistem de recuperare și recirculare a apei pentru spălătorii industriale.",
+      "bg": "Система за възстановяване и рециклиране на вода за индустриални перални.",
+      "hu": "Vízvisszanyerő és -újrahasznosító rendszer ipari mosodákhoz.",
+      "ua": "Система відновлення та рециркуляції води для промислових пралень."
+    },
+    "longDesc": {
+      "ro": "Reduce consumul de apă cu până la 70%, compatibil cu întreaga gamă Danube Industrial.",
+      "bg": "Намалява разхода на вода с до 70%, съвместим с цялата индустриална гама Danube.",
+      "hu": "Akár 70%-kal csökkenti a vízfogyasztást, kompatibilis a teljes Danube ipari termékcsaláddal.",
+      "ua": "Знижує споживання води до 70%, сумісний з усією промисловою лінійкою Danube."
+    }
+  },
+  {
+    "slug": "danube-ozone-box",
+    "category": "industrial-equipment",
+    "categoryName": {
+      "ro": "Echipamente Industriale",
+      "bg": "Индустриално оборудване",
+      "hu": "Ipari berendezések",
+      "ua": "Промислове обладнання"
+    },
+    "subcategory": "ozone-cabinets",
+    "subcategoryName": {
+      "ro": "Cabine de ozonare",
+      "bg": "Озонови камери",
+      "hu": "Ózonkamrák",
+      "ua": "Озонові камери"
+    },
+    "sector": ["spitale", "hoteluri", "self-service"],
+    "price": "4900 €",
+    "image": "/images/products/danube-ozone-box.jpg",
+    "name": {
+      "ro": "Danube Ozone Box",
+      "bg": "Danube Ozone Box",
+      "hu": "Danube Ozone Box",
+      "ua": "Danube Ozone Box"
+    },
+    "shortDesc": {
+      "ro": "Cabină de ozonare pentru dezinfectarea rapidă a textilelor.",
+      "bg": "Озонова камера за бърза дезинфекция на текстил.",
+      "hu": "Ózonkamra textíliák gyors fertőtlenítéséhez.",
+      "ua": "Озонова камера для швидкої дезінфекції текстилю."
+    },
+    "longDesc": {
+      "ro": "Elimină 99,9% dintre bacterii și viruși prin tratare cu ozon, fără chimicale.",
+      "bg": "Премахва 99,9% от бактериите и вирусите чрез озониране, без химикали.",
+      "hu": "99,9%-ban eltávolítja a baktériumokat és vírusokat ózonkezeléssel, vegyszerek nélkül.",
+      "ua": "Знищує 99,9% бактерій і вірусів методом озонування, без хімії."
+    }
+  },
+  {
+    "slug": "danube-industrial-dry-50",
+    "category": "industrial-equipment",
+    "categoryName": {
+      "ro": "Echipamente Industriale",
+      "bg": "Индустриално оборудване",
+      "hu": "Ipari berendezések",
+      "ua": "Промислове обладнання"
+    },
+    "subcategory": "industrial-dryers",
+    "subcategoryName": {
+      "ro": "Uscătoare industriale",
+      "bg": "Индустриални сушилни",
+      "hu": "Ipari szárítógépek",
+      "ua": "Промислові сушарки"
+    },
+    "sector": ["industriale"],
+    "price": "7400 €",
+    "image": "/images/products/danube-industrial-dry-50.jpg",
+    "name": {
+      "ro": "Danube Industrial Dry 50",
+      "bg": "Danube Industrial Dry 50",
+      "hu": "Danube Industrial Dry 50",
+      "ua": "Danube Industrial Dry 50"
+    },
+    "shortDesc": {
+      "ro": "Uscător industrial de 50 kg, ideal pentru fluxuri mari.",
+      "bg": "50 кг индустриална сушилня, идеална за големи натоварвания.",
+      "hu": "50 kg kapacitású ipari szárítógép nagy terheléshez.",
+      "ua": "Промислова сушарка 50 кг, ідеальна для великих обсягів."
+    },
+    "longDesc": {
+      "ro": "Senzori inteligenți de umiditate, tambur inversabil, sistem de recuperare căldură.",
+      "bg": "Интелигентни сензори за влажност, реверсивен барабан, система за възстановяване на топлина.",
+      "hu": "Intelligens nedvességérzékelők, fordítható dob és hővisszanyerő rendszer.",
+      "ua": "Розумні датчики вологості, реверсивний барабан та система рекуперації тепла."
+    }
+  },
+  {
+    "slug": "danube-flatpress-300",
+    "category": "industrial-equipment",
+    "categoryName": {
+      "ro": "Echipamente Industriale",
+      "bg": "Индустриално оборудване",
+      "hu": "Ipari berendezések",
+      "ua": "Промислове обладнання"
+    },
+    "subcategory": "industrial-ironers",
+    "subcategoryName": {
+      "ro": "Calandre industriale",
+      "bg": "Индустриални каландри",
+      "hu": "Ipari kalanderek",
+      "ua": "Промислові каландри"
+    },
+    "sector": ["spitale", "hoteluri"],
+    "price": "9500 €",
+    "image": "/images/products/danube-flatpress-300.jpg",
+    "name": {
+      "ro": "Danube FlatPress 300",
+      "bg": "Danube FlatPress 300",
+      "hu": "Danube FlatPress 300",
+      "ua": "Danube FlatPress 300"
+    },
+    "shortDesc": {
+      "ro": "Calandru industrial pentru textile mari.",
+      "bg": "Индустриален каландър за големи текстили.",
+      "hu": "Ipari kalander nagy textíliákhoz.",
+      "ua": "Промисловий каландер для великих текстилів."
+    },
+    "longDesc": {
+      "ro": "Sistem de presare la temperatură controlată și viteză reglabilă, ideal pentru lenjerii și fețe de masă.",
+      "bg": "Система за пресоване с контролиран температурен режим и регулируема скорост.",
+      "hu": "Beállítható sebességű és vezérelt hőmérsékletű présrendszer, ideális ágyneműkhöz és abroszokhoz.",
+      "ua": "Система пресування з контрольованою температурою та регульованою швидкістю."
+    }
+  },
+  {
+    "slug": "danube-selfwash-mini",
+    "category": "self-service-equipment",
+    "categoryName": {
+      "ro": "Echipamente Self-Service",
+      "bg": "Самообслужващо оборудване",
+      "hu": "Self-service berendezések",
+      "ua": "Обладнання Self-Service"
+    },
+    "subcategory": "self-service-washers",
+    "subcategoryName": {
+      "ro": "Mașini de spălat self-service",
+      "bg": "Перални машини за самообслужване",
+      "hu": "Self-service mosógépek",
+      "ua": "Пральні машини Self-Service"
+    },
+    "sector": ["self-service"],
+    "price": "3400 €",
+    "image": "/images/products/danube-selfwash-mini.jpg",
+    "name": {
+      "ro": "Danube SelfWash Mini",
+      "bg": "Danube SelfWash Mini",
+      "hu": "Danube SelfWash Mini",
+      "ua": "Danube SelfWash Mini"
+    },
+    "shortDesc": {
+      "ro": "Mașină de spălat automată compactă pentru spălătorii self-service.",
+      "bg": "Компактна пералня за самообслужващи перални.",
+      "hu": "Kompakt mosógép self-service mosodákhoz.",
+      "ua": "Компактна пральна машина для самообслуговування."
+    },
+    "longDesc": {
+      "ro": "Sistem de plată integrat, programe rapide, construcție anti-vandalism.",
+      "bg": "Интегрирана платежна система, бързи програми, защита против вандализъм.",
+      "hu": "Integrált fizetési rendszer, gyors programok, vandálbiztos kialakítás.",
+      "ua": "Інтегрована система оплати, швидкі програми та антивандальна конструкція."
+    }
+  },
+  {
+    "slug": "danube-selfdry-pro",
+    "category": "self-service-equipment",
+    "categoryName": {
+      "ro": "Echipamente Self-Service",
+      "bg": "Самообслужващо оборудване",
+      "hu": "Self-service berendezések",
+      "ua": "Обладнання Self-Service"
+    },
+    "subcategory": "self-service-dryers",
+    "subcategoryName": {
+      "ro": "Uscătoare self-service",
+      "bg": "Сушилни за самообслужване",
+      "hu": "Self-service szárítógépek",
+      "ua": "Сушарки Self-Service"
+    },
+    "sector": ["self-service"],
+    "price": "3900 €",
+    "image": "/images/products/danube-selfdry-pro.jpg",
+    "name": {
+      "ro": "Danube SelfDry PRO",
+      "bg": "Danube SelfDry PRO",
+      "hu": "Danube SelfDry PRO",
+      "ua": "Danube SelfDry PRO"
+    },
+    "shortDesc": {
+      "ro": "Uscător automat de înaltă performanță pentru spălătorii self-service.",
+      "bg": "Високопроизводителна сушилня за самообслужващи перални.",
+      "hu": "Nagy teljesítményű szárítógép self-service mosodákhoz.",
+      "ua": "Високопродуктивна сушарка для пралень самообслуговування."
+    },
+    "longDesc": {
+      "ro": "Control digital, senzor de umiditate și protecție la supraîncălzire.",
+      "bg": "Дигитално управление, сензор за влажност и защита от прегряване.",
+      "hu": "Digitális vezérlés, nedvességérzékelő és túlmelegedés elleni védelem.",
+      "ua": "Цифрове керування, датчик вологості та захист від перегріву."
+    }
+  }
+]

@@ -1,0 +1,26 @@
+---
+import { t } from "../utils/i18n.js";
+
+const lang = Astro.props.lang;
+
+// textele vin din i18n
+const title = t(lang, "cta.title");
+const text = t(lang, "cta.text");
+const ctaLabel = t(lang, "cta.button");
+
+// link CTA
+const ctaLink = `/${lang}/contact`;
+---
+
+<section class="bg-danube-blue text-white text-center py-20">
+  <div class="container max-w-4xl mx-auto px-4">
+    <h2 class="text-h2 font-bold mb-6">{title}</h2>
+    <p class="text-base md:text-lg mb-10 text-danube-light">{text}</p>
+    <a
+      href={ctaLink}
+      class="inline-block bg-white text-danube-blue hover:bg-danube-light font-semibold px-8 py-4 rounded-xl transition-all shadow-md"
+    >
+      {ctaLabel}
+    </a>
+  </div>
+</section>

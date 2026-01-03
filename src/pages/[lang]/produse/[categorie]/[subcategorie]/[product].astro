@@ -1,0 +1,180 @@
+---
+import BaseLayout from "../../../../../layouts/BaseLayout.astro";
+import Header from "../../../../../components/Header.astro";
+import Footer from "../../../../../components/Footer.astro";
+import Breadcrumbs from "../../../../../components/Breadcrumbs.astro";
+import ProductGallery from "../../../../../components/ProductGallery.astro";
+import SEO from "../../../../../components/SEO.astro";
+
+import categories from "../../../../../data/categories.json";
+import { t } from "../../../../../utils/i18n.js";
+
+type Lang = "ro" | "bg" | "hu" | "ua";
+
+interface Product {
+  slug: string;
+  price: string;
+  images: string[];
+  name: Record<Lang, string>;
+  shortDesc: Record<Lang, string>;
+  longDesc?: Record<Lang, string>;
+  specs?: Record<string, any>;
+}
+
+export async function getStaticPaths() {
+  const langs: Lang[] = ["ro", "bg", "hu", "ua"];
+  const paths: {
+    params: {
+      lang: Lang;
+      categorie: string;
+      subcategorie: string;
+      product: string;
+    };
+  }[] = [];
+
+  for (const lang of langs) {
+    for (const cat of categories) {
+      for (const sub of cat.subcategories) {
+        try {
+          const products: Product[] = await import(
+            `../../../../../data/products/${cat.slug}/${sub.slug}.json`
+          ).then(m => m.default);
+
+          products.forEach((p) =>
+            paths.push({
+              params: {
+                lang,
+                categorie: cat.slug,
+                subcategorie: sub.slug,
+                product: p.slug
+              }
+            })
+          );
+        } catch {}
+      }
+    }
+  }
+
+  return paths;
+}
+
+const { lang, categorie, subcategorie, product } = Astro.params;
+const safeLang = (lang || "ro") as Lang;
+
+// categoria
+const category = categories.find(c => c.slug === categorie);
+if (!category) return Astro.redirect(`/${safeLang}/produse`);
+
+// subcategoria
+const subcat = category.subcategories.find(s => s.slug === subcategorie);
+if (!subcat) return Astro.redirect(`/${safeLang}/produse/${categorie}`);
+
+// produse subcategorie
+let products: Product[] = [];
+try {
+  products = await import(
+    `../../../../../data/products/${categorie}/${subcategorie}.json`
+  ).then(m => m.default);
+} catch {
+  products = [];
+}
+
+// produsul curent
+const prod = products.find(p => p.slug === product);
+if (!prod) {
+  return Astro.redirect(`/${safeLang}/produse/${categorie}/${subcategorie}`);
+}
+---
+
+<BaseLayout lang={safeLang}>
+  <SEO
+    title={`${prod.name[safeLang]} | Danube România`}
+    description={prod.shortDesc[safeLang]}
+    image={prod.images[0]}
+    type="product"
+    url={`/${safeLang}/produse/${categorie}/${subcategorie}/${prod.slug}`}
+  />
+
+  <Header lang={safeLang} />
+
+  <Breadcrumbs
+    items={[
+      { label: "Acasă", href: `/${safeLang}` },
+      { label: "Produse", href: `/${safeLang}/produse` },
+      { label: category.name[safeLang], href: `/${safeLang}/produse/${categorie}` },
+      { label: subcat.name[safeLang], href: `/${safeLang}/produse/${categorie}/${subcategorie}` },
+      { label: prod.name[safeLang] }
+    ]}
+  />
+
+  <!-- PARTEA 1 - GALERIE + INFO PRODUS -->
+  <main class="container py-20 grid lg:grid-cols-2 gap-16">
+
+    <!-- GALERIE PRODUSE -->
+    <ProductGallery images={prod.images} />
+
+    <div>
+      <h1 class="text-display font-bold text-danube-dark mb-4">
+        {prod.name[safeLang]}
+      </h1>
+
+      <p class="text-lg text-danube-gray-dark mb-6">
+        {prod.longDesc?.[safeLang] ?? prod.shortDesc[safeLang]}
+      </p>
+
+      <p class="text-h3 text-danube-blue font-semibold mb-8">
+        {prod.price}
+      </p>
+
+      <a
+        href={`/${safeLang}/contact`}
+        class="inline-block bg-danube-blue hover:bg-danube-blueLight text-white px-8 py-3 rounded-xl font-medium transition"
+      >
+        Solicită ofertă
+      </a>
+    </div>
+  </main>
+
+  <!-- PARTEA 2 — DESCRIERE SEO + SPECIFICAȚII -->
+  <section class="container mt-20 grid grid-cols-1 lg:grid-cols-3 gap-14 pb-20">
+
+    <!-- 2/3 — DESCRIERE SEO -->
+    <div class="lg:col-span-2">
+      <h2 class="text-h3 font-semibold mb-6 text-danube-dark">
+        {t(safeLang, "product.description") || "Descriere detaliată"}
+      </h2>
+
+      <div class="prose max-w-none">
+        {prod.longDesc?.[safeLang] ?? ""}
+      </div>
+    </div>
+
+    <!-- 1/3 — SPECIFICAȚII TEHNICE -->
+    <aside class="bg-white shadow-card rounded-xl p-6 h-fit">
+      <h2 class="text-h3 font-semibold mb-4">
+        {t(safeLang, "product.technicalSpecs") || "Specificații tehnice"}
+      </h2>
+
+      <ul class="divide-y divide-gray-200">
+        {Object.entries(prod.specs || {}).map(([key, value]) => (
+          <li class="py-3">
+            <div class="flex justify-between gap-4 text-sm">
+              <span class="font-medium text-danube-gray-dark">{key}</span>
+
+              <span class="text-danube-dark text-right">
+                {typeof value === "object"
+                  ? Object.entries(value)
+                      .map(([k, v]) => `${k}: ${v}`)
+                      .join(", ")
+                  : value}
+              </span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </aside>
+
+  </section>
+
+  <Footer lang={safeLang} />
+</BaseLayout>

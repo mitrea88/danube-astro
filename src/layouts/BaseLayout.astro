@@ -1,0 +1,303 @@
+---
+import "../styles/globals.css";
+---
+
+<html lang="ro">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Danube România</title>
+</head>
+
+<body class="font-sans bg-white text-gray-900">
+
+    <!-- 🔥 CANVAS MURDĂRIE -->
+    <canvas id="dirtyCanvas"
+        class="absolute top-0 left-0 z-[9000] pointer-events-none"></canvas>
+
+    <!-- 🔥 CANVAS APĂ -->
+    <canvas id="waterCanvas"
+        class="absolute top-0 left-0 z-[11000] pointer-events-none opacity-0 transition-opacity duration-300"></canvas>
+
+    <!-- 🔥 BUTON CURĂȚARE -->
+    <!-- 🔥 POPUP DANUBE -->
+<div id="wash-button-wrapper"
+     class="fixed inset-0 z-[13000] flex items-center justify-center bg-black/50">
+
+    <div class="bg-white rounded-2xl shadow-2xl p-10 max-w-md w-full text-center">
+        
+        <h2 class="text-2xl font-bold text-danube-dark mb-6">
+            Așa funcționează mașinile de spălat obișnuite…
+        </h2>
+
+        <button id="triggerWash"
+            class="w-full bg-danube-blue text-white py-4 text-lg rounded-xl font-semibold shadow-lg hover:bg-danube-blueLight transition">
+            Vezi puterea Danube
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- 🔥 CONȚINUT SITE -->
+    <div class="relative z-[10] pointer-events-auto">
+        <slot />
+    </div>
+
+    <!-- 🔥 DECOR BULE -->
+    <div id="bubble-container" class="pointer-events-none fixed inset-0 z-[1] overflow-hidden"></div>
+
+
+<!-- ████████████████████████████████████████████████████████████████
+   🔥 CONTROL EFECT — APARE O DATĂ LA 7 ZILE
+   604800000 ms = 7 zile
+████████████████████████████████████████████████████████████████ -->
+
+
+
+<!-- ████████████████████████████████████████████████████████████████
+   🔥 BULE
+████████████████████████████████████████████████████████████████ -->
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+    if (window.__disableWashEffect) return;
+
+    const container = document.getElementById("bubble-container");
+    if (!container) return;
+
+    let last = 0;
+    window.addEventListener("scroll", () => {
+        const now = Date.now();
+        if (now - last < 120) return;
+        last = now;
+
+        const b = document.createElement("div");
+        b.classList.add("bubble");
+        b.style.left = Math.random() * 100 + "vw";
+        const s = 8 + Math.random() * 12;
+        b.style.width = s + "px";
+        b.style.height = s + "px";
+        container.appendChild(b);
+        setTimeout(() => b.remove(), 3000);
+    });
+});
+</script>
+
+
+<!-- ████████████████████████████████████████████████████████████████
+   🔥 EFECT COMPLET SPĂLARE
+████████████████████████████████████████████████████████████████ -->
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+
+    if (window.__disableWashEffect) return;
+
+    const dirtyCanvas = document.getElementById("dirtyCanvas");
+    const waterCanvas = document.getElementById("waterCanvas");
+    const dirty = dirtyCanvas.getContext("2d");
+    const water = waterCanvas.getContext("2d");
+
+    const trigger = document.getElementById("triggerWash");
+    const popup = document.getElementById("wash-button-wrapper");
+
+    /* ---------------------------------------------------------
+       🔥 FULL PAGE CANVAS HEIGHT
+    --------------------------------------------------------- */
+    function resize() {
+        const fullHeight = Math.max(
+            document.body.scrollHeight,
+            document.documentElement.scrollHeight,
+            document.body.offsetHeight,
+            document.documentElement.offsetHeight,
+            document.documentElement.clientHeight
+        );
+
+        dirtyCanvas.width = waterCanvas.width = window.innerWidth;
+        dirtyCanvas.height = waterCanvas.height = fullHeight;
+
+        drawDirtyLayer();
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    /* ---------------------------------------------------------
+       🔥 DESEN STRAT MURDAR
+    --------------------------------------------------------- */
+    function drawDirtyLayer() {
+        const img = new Image();
+        img.src = "/effects/dirty-overlay.png";
+        img.onload = () => {
+            dirty.globalAlpha = 1;
+            dirty.drawImage(img, 0, 0, dirtyCanvas.width, dirtyCanvas.height);
+        };
+    }
+
+    /* ==========================================================
+       ⭐⭐⭐ MOUSE CLEAN PREMIUM
+    ========================================================== */
+document.addEventListener("mousemove", (e) => {
+    const rect = dirtyCanvas.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const r = 32 + Math.random() * 18;
+
+    dirty.save();
+    dirty.globalCompositeOperation = "destination-out";
+
+    const g = dirty.createRadialGradient(x, y, 0, x, y, r * 1.4);
+    g.addColorStop(0, "rgba(0,0,0,1)");
+    g.addColorStop(1, "rgba(0,0,0,0)");
+
+    dirty.fillStyle = g;
+    dirty.beginPath();
+    dirty.arc(x, y, r * 1.4, 0, Math.PI * 2);
+    dirty.fill();
+    dirty.restore();
+
+    water.save();
+    water.globalAlpha = 0.25;
+
+    water.beginPath();
+    water.ellipse(x, y + r * 0.5, r * 0.2, r * 0.8, 0, 0, Math.PI * 2);
+    water.fillStyle = "rgba(255,255,255,0.25)";
+    water.fill();
+
+    water.beginPath();
+    water.ellipse(x - r * 0.3, y - r * 0.3, r * 0.2, r * 0.08, 0, 0, Math.PI * 2);
+    water.fillStyle = "rgba(255,255,255,0.6)";
+    water.fill();
+
+    water.restore();
+});
+
+
+    /* ==========================================================
+       ⭐⭐⭐ PICĂTURI REALISTE
+    ========================================================== */
+
+    class Droplet {
+        constructor(x = Math.random() * waterCanvas.width, y = -80) {
+            this.x = x; this.y = y;
+            this.r = 10 + Math.random() * 25;
+            this.speed = 2 + Math.random() * 3.5;
+            this.opacity = 0.12 + Math.random() * 0.25;
+            this.stretch = 1.2 + Math.random() * 0.8;
+            this.dead = false;
+        }
+
+        update() {
+            this.y += this.speed * (this.r / 12);
+            if (this.y > waterCanvas.height + this.r) this.dead = true;
+            this.clean();
+        }
+
+        draw() {
+            water.beginPath();
+            water.ellipse(
+                this.x, this.y,
+                this.r * 0.55,
+                this.r * this.stretch,
+                0, 0, Math.PI * 2
+            );
+            water.fillStyle = `rgba(255,255,255,${this.opacity})`;
+            water.fill();
+
+            water.beginPath();
+            water.ellipse(
+                this.x - this.r * 0.25,
+                this.y - this.r * 0.25,
+                this.r * 0.2,
+                this.r * 0.3,
+                0, 0, Math.PI * 2
+            );
+            water.fillStyle = `rgba(255,255,255,${this.opacity * 1.6})`;
+            water.fill();
+
+            water.fillStyle = `rgba(255,255,255,${this.opacity * 0.09})`;
+            water.fillRect(this.x - 1.5, this.y - this.r * 4, 3, this.r * 5);
+        }
+
+        clean() {
+            dirty.save();
+            dirty.globalCompositeOperation = "destination-out";
+
+            const g = dirty.createRadialGradient(
+                this.x, this.y, 0,
+                this.x, this.y, this.r * 1.5
+            );
+            g.addColorStop(0, "rgba(0,0,0,1)");
+            g.addColorStop(1, "rgba(0,0,0,0)");
+
+            dirty.fillStyle = g;
+            dirty.beginPath();
+            dirty.arc(this.x, this.y, this.r * 1.5, 0, Math.PI * 2);
+            dirty.fill();
+
+            dirty.restore();
+        }
+    }
+
+    let droplets = [];
+
+    function animate() {
+        water.clearRect(0, 0, waterCanvas.width, waterCanvas.height);
+
+        droplets.forEach((d, i) => {
+            d.update();
+            d.draw();
+            if (d.dead) droplets.splice(i, 1);
+        });
+
+        requestAnimationFrame(animate);
+    }
+    animate();
+
+    function spawnNatural() { droplets.push(new Droplet()); }
+
+    /* ---------------------------------------------------------
+       ⭐⭐⭐ GRID SWEEP
+    --------------------------------------------------------- */
+    let sweepX = 0;
+    let sweepY = 0;
+    const spacing = 60;
+
+    function gridSweep() {
+        if (sweepY > waterCanvas.height) return;
+
+        droplets.push(new Droplet(sweepX, sweepY));
+
+        sweepX += spacing;
+        if (sweepX > waterCanvas.width) {
+            sweepX = 0;
+            sweepY += spacing;
+        }
+
+        setTimeout(gridSweep, 15);
+    }
+
+    /* ---------------------------------------------------------
+       ⭐ PORNIRE EFECT FINAL
+    --------------------------------------------------------- */
+    trigger.addEventListener("click", () => {
+        popup.style.opacity = "0";
+        popup.style.pointerEvents = "none";
+
+        waterCanvas.style.opacity = "1";
+
+        const rain = setInterval(spawnNatural, 35);
+
+        gridSweep();
+
+        setTimeout(() => clearInterval(rain), 5000);
+        setTimeout(() => waterCanvas.style.opacity = "0", 6500);
+
+        // 🔥 Salvăm momentul curățării
+        localStorage.setItem("danube_last_wash", Date.now().toString());
+    });
+
+});
+</script>
+
+</body>
+</html>

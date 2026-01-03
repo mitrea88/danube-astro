@@ -1,0 +1,920 @@
+{
+  "model_code": "DNB-ROWPR-8-ET2",
+  "model_name": {
+    "ro": "DNB-ROWPR-8 ET2",
+    "bg": "DNB-WPR-8 ET2",
+    "ua": "DNB-WPR-8 ET2",
+    "hu": "DNB-WPR-8 ET2"
+  },
+  "product_type": {
+    "ro": "Mașină de spălat profesională",
+    "bg": "Професионална пералня",
+    "ua": "Професійна пральна машина",
+    "hu": "Professzionális mosógép"
+  },
+  "brand": "Danube",
+  "category": "echipamente_profesionale",
+  
+  "descriptions": {
+    "short": {
+      "ro": "Mașină de spălat profesională DNB-ROWPR-8 ET2 de 8 kg cu factor G 450, control ET2 cu ecran tactil 4,3\", cicluri scurte și conectivitate IoT",
+      "bg": "Професионална пералня DNB-WPR-8 ET2 8 кг с G-фактор 450, ET2 управление със сензорен екран 4,3\", кратки цикли и IoT свързаност",
+      "ua": "Професійна пральна машина DNB-WPR-8 ET2 8 кг з G-фактором 450, керування ET2 із сенсорним екраном 4,3\", короткі цикли та IoT підключення",
+      "hu": "Professzionális mosógép DNB-WPR-8 ET2 8 kg G-faktor 450-del, ET2 vezérlés 4,3\" érintőképernyővel, rövid ciklusok és IoT csatlakozás"
+    },
+    "long": {
+      "ro": "Mașina de spălat profesională DNB-ROWPR-8 ET2 oferă versatilitate maximă fiind disponibilă în variantă standard sau self-service, cu alimentare electrică sau cu apă caldă, cu supapă sau pompă de evacuare, și poate fi instalată singur sau în coloană. Cu factor G ridicat de 450 și control ET2 cu ecran tactil de 4,3\", este ideală pentru săli de sport, restaurante, campinguri și spălătorii automatice.",
+      "bg": "Професионалната пералня DNB-WPR-8 ET2 предлага максимална гъвкавост, като е достъпна в стандартна версия или самообслужване, с електрическо или топла вода захранване, с вентил или помпа за изпразване, и може да се монтира самостоятелно или в колона. С висок G-фактор от 450 и ET2 управление със сензорен екран 4,3\", е идеална за спортни зали, ресторанти, къмпинги и автоматични перални.",
+      "ua": "Професійна пральна машина DNB-WPR-8 ET2 забезпечує максимальну універсальність, доступна у стандартній версії або для самообслуговування, з електричним або гарячим водопостачанням, з клапаном або насосом зливу, може встановлюватися окремо або в колону. З високим G-фактором 450 та керуванням ET2 із сенсорним екраном 4,3\", ідеальна для спортзалів, ресторанів, кемпінгів та пралень самообслуговування.",
+      "hu": "A DNB-WPR-8 ET2 professzionális mosógép maximális sokoldalúságot kínál, elérhető standard vagy önkiszolgáló változatban, elektromos vagy melegvizes tápellátással, szeleppel vagy leeresztő szivattyúval, és telepíthető önállóan vagy oszlopban. Magas 450-es G-faktorral és 4,3\" érintőképernyős ET2 vezérléssel ideális edzőtermek, éttermek, kempingek és automata mosodák számára."
+    }
+  },
+
+  "option_groups": {
+    "versatility": {
+      "title": {
+        "ro": "Versatilitate",
+        "bg": "Гъвкавост",
+        "ua": "Універсальність",
+        "hu": "Sokoldalúság"
+      },
+      "features": [
+        {
+          "ro": "Disponibilă în versiune standard sau self-service",
+          "bg": "Налична в стандартна версия или самообслужване",
+          "ua": "Доступна у стандартній версії або для самообслуговування",
+          "hu": "Elérhető standard vagy önkiszolgáló változatban"
+        },
+        {
+          "ro": "Variantă electrică sau cu apă caldă",
+          "bg": "Електрически или с топла вода вариант",
+          "ua": "Електричний варіант або з гарячою водою",
+          "hu": "Elektromos vagy melegvizes változat"
+        },
+        {
+          "ro": "Opțiune cu supapă sau pompă de evacuare",
+          "bg": "Опция с вентил или помпа за изпразване",
+          "ua": "Варіант з клапаном або насосом зливу",
+          "hu": "Szelep vagy leeresztő szivattyú opció"
+        },
+        {
+          "ro": "Instalare independentă sau în coloană",
+          "bg": "Самостоятелен монтаж или в колона",
+          "ua": "Окреме встановлення або в колону",
+          "hu": "Önálló vagy oszlopos telepítés"
+        },
+        {
+          "ro": "Potrivită pentru săli de sport, restaurante, campinguri, spălătorii self-service",
+          "bg": "Подходяща за спортни зали, ресторанти, къмпинги, перални самообслужване",
+          "ua": "Підходить для спортзалів, ресторанів, кемпінгів, пралень самообслуговування",
+          "hu": "Alkalmas edzőtermek, éttermek, kempingek, önkiszolgáló mosodák számára"
+        }
+      ]
+    },
+    "functionality": {
+      "title": {
+        "ro": "Funcționalitate",
+        "bg": "Функционалност",
+        "ua": "Функціональність",
+        "hu": "Funkcionalitás"
+      },
+      "features": [
+        {
+          "ro": "Factor G ridicat de 450",
+          "bg": "Висок G-фактор от 450",
+          "ua": "Високий G-фактор 450",
+          "hu": "Magas G-faktor: 450"
+        },
+        {
+          "ro": "Control ET2 cu ecran tactil de 4,3\" complet programabil și intuitiv",
+          "bg": "ET2 управление със сензорен екран 4,3\", напълно програмируем и интуитивен",
+          "ua": "Керування ET2 із сенсорним екраном 4,3\", повністю програмоване та інтуїтивне",
+          "hu": "ET2 vezérlés 4,3\" érintőképernyővel, teljesen programozható és intuitív"
+        },
+        {
+          "ro": "8 semnale pentru pompe dozatoare standard",
+          "bg": "8 сигнала за стандартни дозиращи помпи",
+          "ua": "8 сигналів для стандартних дозуючих насосів",
+          "hu": "8 jel szabványos adagoló szivattyúkhoz"
+        },
+        {
+          "ro": "Conexiune USB. Software gratuit online pentru programare, telemetrie, analiză date",
+          "bg": "USB връзка. Безплатен онлайн софтуер за програмиране, телеметрия, анализ на данни",
+          "ua": "З'єднання USB. Безкоштовне онлайн програмне забезпечення для програмування, телеметрії, аналізу даних",
+          "hu": "USB csatlakozás. Ingyenes online szoftver programozáshoz, telemetriához, adatelemzéshez"
+        },
+        {
+          "ro": "WET CLEANING standard",
+          "bg": "WET CLEANING стандартно",
+          "ua": "WET CLEANING стандартно",
+          "hu": "WET CLEANING standard"
+        },
+        {
+          "ro": "Cicluri de spălare scurte (putere încălzire 6 kW)",
+          "bg": "Кратки цикли на пране (мощност на нагряване 6 kW)",
+          "ua": "Короткі цикли прання (потужність нагріву 6 кВт)",
+          "hu": "Rövid mosási ciklusok (fűtési teljesítmény 6 kW)"
+        }
+      ]
+    },
+    "connectivity": {
+      "title": {
+        "ro": "Conectivitate",
+        "bg": "Свързаност",
+        "ua": "Підключення",
+        "hu": "Csatlakozás"
+      },
+      "features": [
+        {
+          "ro": "Comunicare Danube Online - IoT standard",
+          "bg": "Danube Online комуникация - IoT стандартно",
+          "ua": "Зв'язок Danube Online - IoT стандартно",
+          "hu": "Danube Online kommunikáció - IoT standard"
+        },
+        {
+          "ro": "Întreținere la distanță",
+          "bg": "Дистанционна поддръжка",
+          "ua": "Віддалене обслуговування",
+          "hu": "Távkarbantartás"
+        },
+        {
+          "ro": "Gestionare spălătorie",
+          "bg": "Управление на перална",
+          "ua": "Управління пральнею",
+          "hu": "Mosoda kezelés"
+        },
+        {
+          "ro": "Sisteme multi-plată",
+          "bg": "Мултиплатежни системи",
+          "ua": "Системи мультиоплати",
+          "hu": "Többfizetési rendszerek"
+        }
+      ]
+    },
+    "efficiency": {
+      "title": {
+        "ro": "Eficiență",
+        "bg": "Ефективност",
+        "ua": "Ефективність",
+        "hu": "Hatékonyság"
+      },
+      "features": [
+        {
+          "ro": "Consum optimizat: reglare automată sau manuală a nivelurilor de apă și detergent în funcție de încărcare",
+          "bg": "Оптимизирана консумация: автоматична или ръчна регулировка на нивата на вода и препарати според натоварването",
+          "ua": "Оптимізоване споживання: автоматичне або ручне регулювання рівнів води та засобів залежно від завантаження",
+          "hu": "Optimalizált fogyasztás: automatikus vagy kézi vízszint és mosószer beállítás a terhelés szerint"
+        },
+        {
+          "ro": "Factor G ridicat: umiditate reziduală redusă, timp de uscare redus, economie de energie",
+          "bg": "Висок G-фактор: намалена остатъчна влага, намалено време за сушене, икономия на енергия",
+          "ua": "Високий G-фактор: знижена залишкова вологість, скорочений час сушіння, економія енергії",
+          "hu": "Magas G-faktor: csökkentett maradék nedvesség, rövidebb szárítási idő, energiamegtakarítás"
+        },
+        {
+          "ro": "Water Saving: selecție din 3 nivele de economisire",
+          "bg": "Water Saving: избор от 3 нива на икономия",
+          "ua": "Water Saving: вибір з 3 рівнів економії",
+          "hu": "Water Saving: választás 3 takarékossági szintből"
+        }
+      ]
+    },
+    "robustness": {
+      "title": {
+        "ro": "Robustețe",
+        "bg": "Здравина",
+        "ua": "Міцність",
+        "hu": "Robusztusság"
+      },
+      "features": [
+        {
+          "ro": "Caroserie skinplate, ușă din aluminiu",
+          "bg": "Корпус от skinplate, врата от алуминий",
+          "ua": "Корпус зі скінплейту, дверцята з алюмінію",
+          "hu": "Skinplate burkolat, alumínium ajtó"
+        },
+        {
+          "ro": "Tambur, cadă și palete din inox AISI-304",
+          "bg": "Барабан, вана и лопатки от инокс AISI-304",
+          "ua": "Барабан, бак та лопаті з нержавіючої сталі AISI-304",
+          "hu": "Dob, kád és lapátok AISI-304 rozsdamentes acélból"
+        },
+        {
+          "ro": "Fără garnitură de cadă: ușor de curățat",
+          "bg": "Без уплътнение на вана: лесно за почистване",
+          "ua": "Без ущільнення бака: легко чистити",
+          "hu": "Nincs kádtömítés: könnyű tisztítani"
+        },
+        {
+          "ro": "Rulmenți și colivii industriale: până la 20.000 ore de funcționare",
+          "bg": "Индустриални лагери и клетки: до 20 000 часа работа",
+          "ua": "Промислові підшипники та сепаратори: до 20 000 годин роботи",
+          "hu": "Ipari csapágyak és kalitkák: akár 20 000 óra működés"
+        },
+        {
+          "ro": "Antrenare și variator industriale",
+          "bg": "Индустриално задвижване и честотен регулатор",
+          "ua": "Промисловий привід та частотний перетворювач",
+          "hu": "Ipari meghajtás és frekvenciaváltó"
+        },
+        {
+          "ro": "Sistem de blocare ușă industrial",
+          "bg": "Индустриална система за заключване на врата",
+          "ua": "Промислова система блокування дверцят",
+          "hu": "Ipari ajtózár rendszer"
+        }
+      ]
+    },
+    "other": {
+      "title": {
+        "ro": "Altele",
+        "bg": "Други",
+        "ua": "Інше",
+        "hu": "Egyéb"
+      },
+      "features": [
+        {
+          "ro": "Suspendate: fără ancorare la sol",
+          "bg": "Окачени: без фиксиране към пода",
+          "ua": "Підвісні: без кріплення до підлоги",
+          "hu": "Felfüggesztett: padlórögzítés nélkül"
+        },
+        {
+          "ro": "2 intrări de apă",
+          "bg": "2 входа за вода",
+          "ua": "2 входи води",
+          "hu": "2 vízbevezetés"
+        },
+        {
+          "ro": "Sertar detergent cu 4 compartimente",
+          "bg": "Чекмедже за препарати с 4 отделения",
+          "ua": "Відсік для засобів з 4 секціями",
+          "hu": "Mosószerfiók 4 rekesszel"
+        },
+        {
+          "ro": "Picioare de nivelare incluse",
+          "bg": "Включени крачета за нивелиране",
+          "ua": "Ніжки для вирівнювання в комплекті",
+          "hu": "Szintezőlábak mellékelve"
+        },
+        {
+          "ro": "Modele cu supapă sau cu pompă de evacuare",
+          "bg": "Модели с вентил или с помпа за изпразване",
+          "ua": "Моделі з клапаном або з насосом зливу",
+          "hu": "Szelep vagy leeresztő szivattyús modellek"
+        },
+        {
+          "ro": "Control electronic al balansului prin variator",
+          "bg": "Електронен контрол на дисбаланса чрез честотен регулатор",
+          "ua": "Електронний контроль дисбалансу через частотний перетворювач",
+          "hu": "Elektronikus egyensúlyhiány-szabályozás frekvenciaváltón keresztül"
+        },
+        {
+          "ro": "Certificări CE și WRAS",
+          "bg": "Сертификати CE и WRAS",
+          "ua": "Сертифікати CE та WRAS",
+          "hu": "CE és WRAS tanúsítványok"
+        }
+      ]
+    }
+  },
+
+  "specifications": {
+    "drum": {
+      "capacity_1_9": {
+        "value": 9,
+        "unit": "kg",
+        "label": {
+          "ro": "Capacitate 1/9",
+          "bg": "Капацитет 1/9",
+          "ua": "Ємність 1/9",
+          "hu": "Kapacitás 1/9"
+        }
+      },
+      "capacity_1_10": {
+        "value": 8,
+        "unit": "kg",
+        "label": {
+          "ro": "Capacitate 1/10",
+          "bg": "Капацитет 1/10",
+          "ua": "Ємність 1/10",
+          "hu": "Kapacitás 1/10"
+        }
+      },
+      "volume": {
+        "value": 80,
+        "unit": "l",
+        "label": {
+          "ro": "Volum",
+          "bg": "Обем",
+          "ua": "Об'єм",
+          "hu": "Térfogat"
+        }
+      },
+      "diameter": {
+        "value": 532,
+        "unit": "mm",
+        "label": {
+          "ro": "Diametru",
+          "bg": "Диаметър",
+          "ua": "Діаметр",
+          "hu": "Átmérő"
+        }
+      },
+      "depth": {
+        "value": 360,
+        "unit": "mm",
+        "label": {
+          "ro": "Adâncime",
+          "bg": "Дълбочина",
+          "ua": "Глибина",
+          "hu": "Mélység"
+        }
+      }
+    },
+    "general_data": {
+      "wash_spin_speed": {
+        "value": "50 / 1250",
+        "unit": "rpm",
+        "label": {
+          "ro": "Viteză spălare / Stoarcere",
+          "bg": "Скорост пране / Центрофугиране",
+          "ua": "Швидкість прання / Віджимання",
+          "hu": "Mosási / Centrifugálási sebesség"
+        }
+      },
+      "g_factor": {
+        "value": 450,
+        "unit": "",
+        "label": {
+          "ro": "Factor G",
+          "bg": "G-фактор",
+          "ua": "G-фактор",
+          "hu": "G-faktor"
+        }
+      },
+      "dynamic_force": {
+        "value": "1,47±0,53",
+        "unit": "KN",
+        "label": {
+          "ro": "Forță dinamică",
+          "bg": "Динамична сила",
+          "ua": "Динамічна сила",
+          "hu": "Dinamikus erő"
+        }
+      },
+      "dynamic_force_frequency": {
+        "value": 18.33,
+        "unit": "Hz",
+        "label": {
+          "ro": "Frecvență forță dinamică",
+          "bg": "Честота на динамичната сила",
+          "ua": "Частота динамічної сили",
+          "hu": "Dinamikus erő frekvenciája"
+        }
+      },
+      "noise_level": {
+        "value": "<70",
+        "unit": "dB",
+        "label": {
+          "ro": "Nivel sonor",
+          "bg": "Ниво на шум",
+          "ua": "Рівень шуму",
+          "hu": "Zajszint"
+        }
+      },
+      "self_service_version": {
+        "value": "DA",
+        "label": {
+          "ro": "Versiune self-service",
+          "bg": "Версия самообслужване",
+          "ua": "Версія самообслуговування",
+          "hu": "Önkiszolgáló változat"
+        }
+      },
+      "double_drain": {
+        "value": "OPȚIONAL",
+        "label": {
+          "ro": "Evacuare dublă",
+          "bg": "Двойно изпразване",
+          "ua": "Подвійний злив",
+          "hu": "Dupla lefolyó"
+        }
+      }
+    },
+    "door": {
+      "hub_center_height": {
+        "value": 537,
+        "unit": "mm",
+        "label": {
+          "ro": "Înălțime centru hublou",
+          "bg": "Височина център на илюминатор",
+          "ua": "Висота центру люка",
+          "hu": "Ablak középpontjának magassága"
+        }
+      },
+      "hub_bottom_height": {
+        "value": 280,
+        "unit": "mm",
+        "label": {
+          "ro": "Înălțime jos hublou",
+          "bg": "Височина дъно на илюминатор",
+          "ua": "Висота низу люка",
+          "hu": "Ablak alját magassága"
+        }
+      },
+      "diameter": {
+        "value": 373,
+        "unit": "mm",
+        "label": {
+          "ro": "Diametru",
+          "bg": "Диаметър",
+          "ua": "Діаметр",
+          "hu": "Átmérő"
+        }
+      }
+    },
+    "power": {
+      "motor": {
+        "value": 0.75,
+        "unit": "kW",
+        "label": {
+          "ro": "Motor",
+          "bg": "Мотор",
+          "ua": "Двигун",
+          "hu": "Motor"
+        }
+      },
+      "heating_electric": {
+        "value": 6,
+        "unit": "kW",
+        "label": {
+          "ro": "Încălzire (modele electrice)",
+          "bg": "Нагряване (електрически модели)",
+          "ua": "Нагрів (електричні моделі)",
+          "hu": "Fűtés (elektromos modellek)"
+        }
+      },
+      "max_power_electric": {
+        "value": 6.25,
+        "unit": "kW",
+        "label": {
+          "ro": "Putere maximă (modele electrice)",
+          "bg": "Максимална мощност (електрически модели)",
+          "ua": "Максимальна потужність (електричні моделі)",
+          "hu": "Maximális teljesítmény (elektromos modellek)"
+        }
+      },
+      "max_power_hw": {
+        "value": 0.75,
+        "unit": "kW",
+        "label": {
+          "ro": "Putere maximă (abur sau apă caldă)",
+          "bg": "Максимална мощност (пара или топла вода)",
+          "ua": "Максимальна потужність (пара або гаряча вода)",
+          "hu": "Maximális teljesítmény (gőz vagy melegvíz)"
+        }
+      }
+    },
+    "connections": {
+      "electric": {
+        "110v_single": {
+          "value": "2x1,5+T - 16A",
+          "label": {
+            "ro": "Tensiune 110V - I + N + T",
+            "bg": "Напрежение 110V - I + N + T",
+            "ua": "Напруга 110В - I + N + T",
+            "hu": "Feszültség 110V - I + N + T"
+          }
+        },
+        "230v_single_electric": {
+          "value": "2x6+T - 40A",
+          "label": {
+            "ro": "Tensiune 230V - I + N + T (electric)",
+            "bg": "Напрежение 230V - I + N + T (електрическо)",
+            "ua": "Напруга 230В - I + N + T (електричний)",
+            "hu": "Feszültség 230V - I + N + T (elektromos)"
+          }
+        },
+        "230v_single_hw": {
+          "value": "2x1,5+T - 16A",
+          "label": {
+            "ro": "Tensiune 230V - I + N + T (apă caldă)",
+            "bg": "Напрежение 230V - I + N + T (топла вода)",
+            "ua": "Напруга 230В - I + N + T (гаряча вода)",
+            "hu": "Feszültség 230V - I + N + T (melegvíz)"
+          }
+        },
+        "230v_three": {
+          "value": "3x2,5+T - 20A",
+          "label": {
+            "ro": "Tensiune 230V - III + T",
+            "bg": "Напрежение 230V - III + T",
+            "ua": "Напруга 230В - III + T",
+            "hu": "Feszültség 230V - III + T"
+          }
+        },
+        "400v_three": {
+          "value": "4x1,5+T - 16A",
+          "label": {
+            "ro": "Tensiune 400V - III + N + T",
+            "bg": "Напрежение 400V - III + N + T",
+            "ua": "Напруга 400В - III + N + T",
+            "hu": "Feszültség 400V - III + N + T"
+          }
+        }
+      },
+      "water": {
+        "inlet": {
+          "value": "3/4\"",
+          "unit": "inch",
+          "label": {
+            "ro": "Intrare apă",
+            "bg": "Вход за вода",
+            "ua": "Вхід води",
+            "hu": "Vízbevezetés"
+          }
+        },
+        "pressure": {
+          "value": "2-4",
+          "unit": "kgs/cm²",
+          "label": {
+            "ro": "Presiune apă",
+            "bg": "Налягане на водата",
+            "ua": "Тиск води",
+            "hu": "Víznyomás"
+          }
+        }
+      },
+      "drain": {
+        "valve": {
+          "value": "2\"",
+          "unit": "mm/inch",
+          "label": {
+            "ro": "Supapă evacuare",
+            "bg": "Вентил за изпразване",
+            "ua": "Клапан зливу",
+            "hu": "Leeresztő szelep"
+          }
+        },
+        "pump": {
+          "value": "1\"",
+          "unit": "mm/inch",
+          "label": {
+            "ro": "Pompă evacuare",
+            "bg": "Помпа за изпразване",
+            "ua": "Насос зливу",
+            "hu": "Leeresztő szivattyú"
+          }
+        },
+        "flow": {
+          "value": 140,
+          "unit": "l/min",
+          "label": {
+            "ro": "Debit evacuare",
+            "bg": "Дебит на изпразване",
+            "ua": "Витрата зливу",
+            "hu": "Leeresztési sebesség"
+          }
+        }
+      }
+    },
+    "dimensions": {
+      "net_width": {
+        "value": 680,
+        "unit": "mm",
+        "label": {
+          "ro": "Lățime netă",
+          "bg": "Нетна ширина",
+          "ua": "Ширина нетто",
+          "hu": "Nettó szélesség"
+        }
+      },
+      "gross_width": {
+        "value": 710,
+        "unit": "mm",
+        "label": {
+          "ro": "Lățime brută",
+          "bg": "Брутна ширина",
+          "ua": "Ширина брутто",
+          "hu": "Bruttó szélesség"
+        }
+      },
+      "net_depth": {
+        "value": 698,
+        "unit": "mm",
+        "label": {
+          "ro": "Adâncime netă",
+          "bg": "Нетна дълбочина",
+          "ua": "Глибина нетто",
+          "hu": "Nettó mélység"
+        }
+      },
+      "gross_depth": {
+        "value": 832,
+        "unit": "mm",
+        "label": {
+          "ro": "Adâncime brută",
+          "bg": "Брутна дълбочина",
+          "ua": "Глибина брутто",
+          "hu": "Bruttó mélység"
+        }
+      },
+      "net_height": {
+        "value": 1040,
+        "unit": "mm",
+        "label": {
+          "ro": "Înălțime netă",
+          "bg": "Нетна височина",
+          "ua": "Висота нетто",
+          "hu": "Nettó magasság"
+        }
+      },
+      "gross_height": {
+        "value": 1158,
+        "unit": "mm",
+        "label": {
+          "ro": "Înălțime brută",
+          "bg": "Брутна височина",
+          "ua": "Висота брутто",
+          "hu": "Bruttó magasság"
+        }
+      },
+      "net_weight": {
+        "value": 150,
+        "unit": "kg",
+        "label": {
+          "ro": "Greutate netă",
+          "bg": "Нетно тегло",
+          "ua": "Вага нетто",
+          "hu": "Nettó súly"
+        }
+      },
+      "gross_weight": {
+        "value": 161,
+        "unit": "kg",
+        "label": {
+          "ro": "Greutate brută",
+          "bg": "Брутно тегло",
+          "ua": "Вага брутто",
+          "hu": "Bruttó súly"
+        }
+      },
+      "volume": {
+        "value": "0,49 / 0,68",
+        "unit": "m³",
+        "label": {
+          "ro": "Volum",
+          "bg": "Обем",
+          "ua": "Об'єм",
+          "hu": "Térfogat"
+        }
+      }
+    }
+  },
+
+  "options": [
+    {
+      "code": "DQ-2",
+      "name": {
+        "ro": "Kit 2 pompe dozatoare DQ-2",
+        "bg": "Комплект 2 дозиращи помпи DQ-2",
+        "ua": "Комплект 2 дозуючі насоси DQ-2",
+        "hu": "DQ-2 2 adagoló szivattyú készlet"
+      }
+    },
+    {
+      "code": "DB-1",
+      "name": {
+        "ro": "Pompă suplimentară DB-1",
+        "bg": "Допълнителна помпа DB-1",
+        "ua": "Додатковий насос DB-1",
+        "hu": "Kiegészítő szivattyú DB-1"
+      }
+    },
+    {
+      "code": "DD-KIT",
+      "name": {
+        "ro": "DD Kit evacuare dublă WPR 8-10 (doar model cu supapă)",
+        "bg": "DD Комплект двойно изпразване WPR 8-10 (само модел с вентил)",
+        "ua": "DD Комплект подвійного зливу WPR 8-10 (тільки модель з клапаном)",
+        "hu": "DD Dupla leeresztő készlet WPR 8-10 (csak szelep modell)"
+      }
+    },
+    {
+      "code": "P-KIT",
+      "name": {
+        "ro": "P Kit transformare supapă în pompă WPR-8/10",
+        "bg": "P Комплект преобразуване вентил в помпа WPR-8/10",
+        "ua": "P Комплект перетворення клапана на насос WPR-8/10",
+        "hu": "P Szelep-szivattyú átalakító készlet WPR-8/10"
+      }
+    },
+    {
+      "code": "V-KIT",
+      "name": {
+        "ro": "Kit transformare pompă în supapă WPR-8/10",
+        "bg": "Комплект преобразуване помпа във вентил WPR-8/10",
+        "ua": "Комплект перетворення насоса на клапан WPR-8/10",
+        "hu": "Szivattyú-szelep átalakító készlet WPR-8/10"
+      }
+    },
+    {
+      "code": "SG",
+      "name": {
+        "ro": "SG Garnitură ușă silicon WPR 8-10",
+        "bg": "SG Силиконово уплътнение на врата WPR 8-10",
+        "ua": "SG Силіконове ущільнення дверцят WPR 8-10",
+        "hu": "SG Szilikon ajtótömítés WPR 8-10"
+      }
+    },
+    {
+      "code": "RD",
+      "name": {
+        "ro": "RD Deschidere ușă inversată",
+        "bg": "RD Обратно отваряне на врата",
+        "ua": "RD Реверсивне відкривання дверцят",
+        "hu": "RD Fordított ajtónyitás"
+      }
+    },
+    {
+      "code": "TR",
+      "name": {
+        "ro": "TR Model tropicalizat (ET2)",
+        "bg": "TR Тропикализиран модел (ET2)",
+        "ua": "TR Тропікалізована модель (ET2)",
+        "hu": "TR Trópusi modell (ET2)"
+      }
+    },
+    {
+      "code": "DS",
+      "name": {
+        "ro": "DS Sertar detergent superior pentru WPR 8-10",
+        "bg": "DS Горно чекмедже за препарати за WPR 8-10",
+        "ua": "DS Верхній відсік для засобів для WPR 8-10",
+        "hu": "DS Felső mosószerfiók WPR 8-10-hez"
+      }
+    },
+    {
+      "code": "XD",
+      "name": {
+        "ro": "XD Placă 6 semnale suplimentare WPR 8-10",
+        "bg": "XD Карта 6 допълнителни сигнала WPR 8-10",
+        "ua": "XD Плата 6 додаткових сигналів WPR 8-10",
+        "hu": "XD 6 további jel lap WPR 8-10"
+      }
+    },
+    {
+      "code": "NC",
+      "name": {
+        "ro": "NC Supapă normal închisă",
+        "bg": "NC Нормално затворен вентил",
+        "ua": "NC Нормально закритий клапан",
+        "hu": "NC Normál zárt szelep"
+      }
+    },
+    {
+      "code": "SOCLU-ERG-SKIN",
+      "name": {
+        "ro": "Soclu ergonomic WPR-DPR - skinplate",
+        "bg": "Ергономична основа WPR-DPR - skinplate",
+        "ua": "Ергономічна основа WPR-DPR - скінплейт",
+        "hu": "Ergonomikus talapzat WPR-DPR - skinplate"
+      }
+    },
+    {
+      "code": "SOCLU-ERG-INOX",
+      "name": {
+        "ro": "Soclu ergonomic WPR-DPR - inox",
+        "bg": "Ергономична основа WPR-DPR - инокс",
+        "ua": "Ергономічна основа WPR-DPR - нержавіюча сталь",
+        "hu": "Ergonomikus talapzat WPR-DPR - rozsdamentes"
+      }
+    },
+    {
+      "code": "SOCLU-MOPS-SKIN",
+      "name": {
+        "ro": "Soclu mops WPR 8-10 - skinplate",
+        "bg": "Основа за мопове WPR 8-10 - skinplate",
+        "ua": "Основа для швабр WPR 8-10 - скінплейт",
+        "hu": "Mop talapzat WPR 8-10 - skinplate"
+      }
+    },
+    {
+      "code": "SOCLU-MOPS-INOX",
+      "name": {
+        "ro": "Soclu mops WPR 8-10 - inox",
+        "bg": "Основа за мопове WPR 8-10 - инокс",
+        "ua": "Основа для швабр WPR 8-10 - нержавіюча сталь",
+        "hu": "Mop talapzat WPR 8-10 - rozsdamentes"
+      }
+    },
+    {
+      "code": "SOCLU-RECUP-SKIN",
+      "name": {
+        "ro": "Soclu recuperare apă WPR 8-10 - skinplate",
+        "bg": "Основа за рециклиране на вода WPR 8-10 - skinplate",
+        "ua": "Основа для збору води WPR 8-10 - скінплейт",
+        "hu": "Víz-visszanyerő talapzat WPR 8-10 - skinplate"
+      }
+    },
+    {
+      "code": "SOCLU-RECUP-INOX",
+      "name": {
+        "ro": "Soclu recuperare apă WPR 8-10 - inox",
+        "bg": "Основа за рециклиране на вода WPR 8-10 - инокс",
+        "ua": "Основа для збору води WPR 8-10 - нержавіюча сталь",
+        "hu": "Víz-visszanyerő talapzat WPR 8-10 - rozsdamentes"
+      }
+    },
+    {
+      "code": "SSC",
+      "name": {
+        "ro": "SSC Caroserie inox AISI-304 WPR 8-10",
+        "bg": "SSC Корпус инокс AISI-304 WPR 8-10",
+        "ua": "SSC Корпус нержавіюча сталь AISI-304 WPR 8-10",
+        "hu": "SSC AISI-304 rozsdamentes burkolat WPR 8-10"
+      }
+    },
+    {
+      "code": "UD",
+      "name": {
+        "ro": "UD Kit deschidere ușă temporizată WPR 8-10",
+        "bg": "UD Комплект таймер за отваряне на врата WPR 8-10",
+        "ua": "UD Комплект відкладеного відкривання дверцят WPR 8-10",
+        "hu": "UD Késleltetett ajtónyitás készlet WPR 8-10"
+      }
+    },
+    {
+      "code": "MARINE",
+      "name": {
+        "ro": "Supl 380-440V III 50/60 Marine WPR 8-10",
+        "bg": "Допълнение 380-440V III 50/60 Marine WPR 8-10",
+        "ua": "Додаток 380-440В III 50/60 Marine WPR 8-10",
+        "hu": "Kiegészítő 380-440V III 50/60 Marine WPR 8-10"
+      }
+    },
+    {
+      "code": "110V",
+      "name": {
+        "ro": "Supl 110-120/I/50-60 Hz WPR 8-10",
+        "bg": "Допълнение 110-120/I/50-60 Hz WPR 8-10",
+        "ua": "Додаток 110-120/I/50-60 Гц WPR 8-10",
+        "hu": "Kiegészítő 110-120/I/50-60 Hz WPR 8-10"
+      }
+    },
+    {
+      "code": "PAYMENT",
+      "name": {
+        "ro": "Opțiuni plată pentru self-service",
+        "bg": "Опции за плащане за самообслужване",
+        "ua": "Опції оплати для самообслуговування",
+        "hu": "Fizetési opciók önkiszolgálóhoz"
+      }
+    },
+    {
+      "code": "IOT",
+      "name": {
+        "ro": "Licență IoT - Danube Online",
+        "bg": "Лиценз IoT - Danube Online",
+        "ua": "Ліцензія IoT - Danube Online",
+        "hu": "IoT licenc - Danube Online"
+      }
+    }
+  ],
+
+  "images": {
+    "main": "WPR-8_ET2_main.jpg",
+    "gallery": [
+      "WPR-8_ET2_front.jpg",
+      "WPR-8_ET2_side.jpg",
+      "WPR-8_ET2_back.jpg",
+      "WPR-8_ET2_control.jpg"
+    ],
+    "technical_drawing": "WPR-8_ET2_dimensions.pdf"
+  },
+
+  "documents": {
+    "datasheet": {
+      "ro": "WPR-8_ET2_FR.pdf",
+      "en": "WPR-8_ET2_EN.pdf"
+    },
+    "manual": {
+      "ro": "WPR-8_ET2_manual_RO.pdf",
+      "en": "WPR-8_ET2_manual_EN.pdf"
+    }
+  },
+
+  "certifications": ["CE", "WRAS"],
+
+  "warranty": {
+    "duration": 24,
+    "unit": "months",
+    "label": {
+      "ro": "Garanție",
+      "bg": "Гаранция",
+      "ua": "Гарантія",
+      "hu": "Garancia"
+    }
+  }
+}

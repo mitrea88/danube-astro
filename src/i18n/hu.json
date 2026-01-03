@@ -1,0 +1,84 @@
+{
+  "menu": {
+    "home": "Főoldal",
+    "sectors": "Szektorok",
+    "products": "Termékek",
+    "about": "Rólunk",
+    "contact": "Kapcsolat"
+  },
+  "buttons": {
+    "quote": "Ajánlatkérés",
+    "viewProducts": "Termékek megtekintése",
+    "contactUs": "Lépjen kapcsolatba velünk"
+  },
+  "sections": {
+    "recommendedProducts": "Ajánlott termékek",
+    "sectorsTitle": "Tevékenységi területek",
+    "productsTitle": "Termékek",
+    "subcategoriesTitle": "Alkategóriák",
+    "heroTitle": "Ipari teljesítmény, garantált hatékonyság.",
+    "heroSubtitle": "Danube berendezések – teljes körű megoldások professzionális mosodák számára."
+  },
+  "cta": {
+  "title": "Fedezze fel a Danube berendezéseket",
+  "text": "Tekintse meg a teljes termékkínálatot, és lépjen kapcsolatba velünk az Ön vállalkozásához legmegfelelőbb megoldásért.",
+  "button": "Lépjen kapcsolatba velünk"
+},
+"footer": {
+  "company": "Danube Magyarország",
+  "rights": "Minden jog fenntartva.",
+  "nav": {
+    "home": "Főoldal",
+    "sectors": "Szektorok",
+    "products": "Termékek",
+    "about": "Rólunk",
+    "contact": "Kapcsolat"
+  }
+},
+  "messages": {
+    "noProducts": "Jelenleg nincs termék ebben az alkategóriában."
+  },
+  "contact": {
+  "title": "Lépjen kapcsolatba velünk",   
+  "subtitle": "Itt vagyunk, hogy segítsünk.",
+  "fields": {
+    "h2": "Kapcsolati adatok",
+    "h2-msg": "Üzenet küldése",
+    "name": "Név és cég",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "message": "Üzenet",
+    "upload": "Csatolmány (opcionális)",
+    "workHours": "Munkaidő",
+    "L-V": "Hétfő – Péntek: 08:30 – 17:30",
+    "W": "Hétvége: Zárva",
+    "placeholder": "Részletezze kérését (berendezés modellek, terméknevek, műszaki adatok stb.)"
+  },
+  "submit": "Üzenet küldése"  
+  },
+  "about": {
+  "title": "Rólunk",
+  "intro": "A Danube egy 1947-ben Franciaországban alapított márka, amely professzionális és ipari mosodai megoldásokra specializálódott. Romániában az eredeti francia minőséget képviseljük.",
+
+  "historyTitle": "Történetünk",
+  "historyText": "A Danube 1947-ben Lyonban jött létre, és mára Európa egyik vezető ipari mosodai gépgyártója. Több mint 75 év tapasztalattal termékeink több mint 90 országban vannak jelen.",
+
+  "missionTitle": "Küldetésünk",
+  "missionText": "Hatékony, megbízható és gazdaságos megoldásokat kínálunk, amelyek optimalizálják a mosási folyamatokat, csökkentik a fogyasztást és hosszú élettartamot biztosítanak.",
+
+  "whyTitle": "Miért válassza a Danube-ot?",
+  "whyText": "Megoldásainkat a teljesítményre, minőségre és biztonságra tervezték. Széles körben használják szállodákban, kórházakban, egészségügyi intézményekben, az iparban és más igényes ágazatokban.",
+  "why1": "Globális tapasztalat",
+  "why1text": "Több mint 90 országban jelen lévő és nemzetközileg elismert márka.",
+  "why2": "Francia gyártás",
+  "why2text": "Az Európai Unióban tervezett és gyártott berendezések.",
+  "why3": "Folyamatos innováció",
+  "why3text": "Fejlett technológia, energiahatékonyság és nagy megbízhatóság.",
+
+  "ecoTitle": "Környezeti felelősség",
+  "ecoText": "A Danube modern technológiákkal csökkenti a víz-, energia- és mosószer-fogyasztást, hozzájárulva a fenntarthatósághoz és a környezet védelméhez.",
+
+  "romaniaTitle": "Danube Románia",
+  "romaniaText": "Tanácsadást, telepítést, hivatalos szervizt és pótalkatrészeket kínálunk. Teljes körű partnere vagyunk a professzionális ipari berendezések területén."
+}
+}

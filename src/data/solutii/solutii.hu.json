@@ -1,0 +1,108 @@
+{
+  "title": "Danube Megoldások",
+
+  "blue-wash": {
+    "name": "Blue Wash",
+    "slug_local": "blue-wash",
+    "short": "Teljes és moduláris önkiszolgáló mosoda megoldás gyors telepítéssel.",
+    "long": "A Blue Wash olyan vállalkozók számára készült, akik gyorsan szeretnének modern, energiatakarékos és teljesen digitalizált önkiszolgáló mosodát indítani. A rendszer professzionális berendezéseket, fizetési megoldásokat, IoT kapcsolatot és online menedzsmentet tartalmaz.",
+    "benefits": [
+      "Gyors telepítés bármilyen helyszínen",
+      "Hosszú élettartamú professzionális berendezések",
+      "Alacsony víz-, energia- és mosószerfogyasztás",
+      "Moduláris kialakítás – rugalmas elrendezés",
+      "Többféle fizetési rendszer (kártya, érme, token, app)",
+      "Valós idejű online monitorozás és statisztika"
+    ],
+    "hero": "/images/solutii/blue-wash/hero.jpg",
+    "images": [
+      "/images/solutii/blue-wash/01.jpg",
+      "/images/solutii/blue-wash/02.jpg",
+      "/images/solutii/blue-wash/03.jpg"
+    ]
+  },
+
+  "blue-washbox": {
+    "name": "Blue WashBox",
+    "slug_local": "blue-washbox",
+    "short": "Mobil és kompakt mosoda konténerben — teljesen felszerelve.",
+    "long": "A Blue WashBox egy teljesen felszerelt mosoda, amely konténerben kerül szállításra, üzemkész állapotban. Ideális kempingekhez, benzinkutakhoz, turisztikai területekhez, ipari parkokhoz és ideiglenes létesítményekhez. Nem igényel komoly átalakítást és könnyen áthelyezhető.",
+    "benefits": [
+      "Ultragyors telepítés – plug & play",
+      "Mobil és könnyen áthelyezhető",
+      "Magas teljesítményű professzionális berendezések",
+      "Tökéletes olyan helyekre, ahol nincs kereskedelmi tér",
+      "Időjárásálló, tartós kivitel",
+      "Kiszámítható üzemeltetési költségek"
+    ],
+    "hero": "/images/solutii/blue-washbox/hero.jpg",
+    "images": [
+      "/images/solutii/blue-washbox/01.jpg",
+      "/images/solutii/blue-washbox/02.jpg",
+      "/images/solutii/blue-washbox/03.jpg"
+    ]
+  },
+
+  "blue-corner": {
+    "name": "Blue Corner",
+    "slug_local": "blue-corner",
+    "short": "Kompakt önkiszolgáló mosoda kis helyekre — ideális benzinkutaknak és aparthoteleknek.",
+    "long": "A Blue Corner kifejezetten olyan helyszínekre készült, ahol kevés a rendelkezésre álló hely, de szükség van professzionális mosási és szárítási szolgáltatásra. Tökéletes aparthotelekhez, irodaházakhoz, egyetemekhez és nagy forgalmú létesítményekhez.",
+    "benefits": [
+      "Minimális helyigény",
+      "Gyors telepítés átalakítás nélkül",
+      "Alacsony üzemeltetési költségek",
+      "Ideális nagy felhasználói forgalomhoz",
+      "Önkiszolgáló fizetési rendszer integrálva",
+      "Tartós Danube professzionális gépek"
+    ],
+    "hero": "/images/solutii/blue-corner/hero.jpg",
+    "images": [
+      "/images/solutii/blue-corner/01.jpg",
+      "/images/solutii/blue-corner/02.jpg",
+      "/images/solutii/blue-corner/03.jpg"
+    ]
+  },
+
+  "wet-cleaning": {
+    "name": "Wet Cleaning",
+    "slug_local": "wet-cleaning",
+    "short": "Professzionális nedves tisztítási technológia – környezetbarát alternatíva a vegytisztításhoz.",
+    "long": "A Wet Cleaning technológia lehetővé teszi a kényes textíliák kíméletes, kiváló minőségű tisztítását vízzel és biológiailag lebomló tisztítószerekkel, vegyszerek nélkül. Ideális modern mosodák és prémium szolgáltatások számára.",
+    "benefits": [
+      "Vegyszermentes, toxikus gőzök nélkül",
+      "Kíméletes a kényes anyagokhoz",
+      "Alacsony víz- és energiafogyasztás",
+      "Professzionálisan szabályozott szárítás",
+      "Gyors feldolgozás nagy mennyiségekhez",
+      "Ideális prémium mosodák számára"
+    ],
+    "hero": "/images/solutii/wet-cleaning/hero.jpg",
+    "images": [
+      "/images/solutii/wet-cleaning/01.jpg",
+      "/images/solutii/wet-cleaning/02.jpg",
+      "/images/solutii/wet-cleaning/03.jpg"
+    ]
+  },
+
+  "clean-rooms": {
+    "name": "Clean Rooms",
+    "slug_local": "clean-rooms",
+    "short": "Steril terekhez készült berendezések — gyógyszeripar, orvosi és laboratóriumi környezet.",
+    "long": "A Clean Room megoldások a legszigorúbb higiéniai, biztonsági és nyomon követési követelményeknek megfelelően készültek. A higiéniai falú mosógépek garantálják a teljes szennyeződés-megelőzést.",
+    "benefits": [
+      "Higiéniai fal a tiszta és szennyezett oldal szétválasztására",
+      "Teljes digitális nyomon követhetőség",
+      "Nemzetközi egészségügyi szabványoknak megfelelő kialakítás",
+      "Energiatakarékos működés és hosszú élettartam",
+      "IoT alapú távfelügyelet és kontroll",
+      "Ideális kórházak, laborok és gyógyszeripar számára"
+    ],
+    "hero": "/images/solutii/clean-rooms/hero.jpg",
+    "images": [
+      "/images/solutii/clean-rooms/01.jpg",
+      "/images/solutii/clean-rooms/02.jpg",
+      "/images/solutii/clean-rooms/03.jpg"
+    ]
+  }
+}

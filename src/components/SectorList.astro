@@ -1,0 +1,53 @@
+---
+import sectors from "../data/sectors.json";
+
+const lang = Astro.props.lang || "ro";
+const safeLang = lang.split("-")[0]; // ro-RO → ro
+---
+
+<div class="grid gap-10 md:grid-cols-3">
+  {sectors.map((sector) => {
+    // fallback nume / descriere dacă limba nu există
+    const name =
+      sector.name?.[safeLang] ||
+      sector.name?.ro ||
+      "Fără titlu";
+
+    const description =
+      sector.description?.[safeLang] ||
+      sector.description?.ro ||
+      "";
+
+    // fallback imagine (heroImage → image)
+    const img =
+      sector.heroImage ||
+      sector.image ||
+      "/images/fallback.jpg"; // dacă nu ai fallback, pune orice
+  return (
+    <a
+      href={`/${safeLang}/sectoare/${sector.slug}`}
+      class="group block rounded-2xl overflow-hidden shadow-card bg-white hover:shadow-lg transition-all"
+    >
+      <div class="relative h-56 overflow-hidden">
+        {img && (
+          <img
+            src={img}
+            alt={name}
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            loading="lazy"
+          />
+        )}
+
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-h4 font-semibold drop-shadow-lg">
+          {name}
+        </h3>
+      </div>
+
+      <div class="p-5">
+        <p class="text-danube-gray-dark text-sm">{description}</p>
+      </div>
+    </a>
+  );
+  })}
+</div>

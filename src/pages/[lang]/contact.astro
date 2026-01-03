@@ -1,0 +1,128 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { t } from "../../utils/i18n.js";
+
+const lang = Astro.params.lang;
+
+const phone = "0371 232 404";
+const email = "office@danube-romania.ro";
+
+export function getStaticPaths() {
+  const langs = ["ro", "bg", "hu", "ua"];
+  return langs.map((lang) => ({ params: { lang } }));
+}
+
+---
+
+<BaseLayout title={`${t(lang, "menu.contact")} – Danube România`}>
+  <Header lang={lang} />
+
+  <Breadcrumbs
+    items={[
+      { label: t(lang, "menu.home"), href: `/${lang}/` },
+      { label: t(lang, "menu.contact") }
+    ]}
+  />
+
+  <main class="bg-danube-light py-12">
+    <section class="max-w-5xl mx-auto px-4">
+      <h1 class="text-4xl font-bold text-danube-dark mb-6">
+  {t(lang, "contact.title")}
+</h1>
+
+      <p class="text-lg text-danube-grayDark max-w-3xl">
+  {t(lang, "contact.subtitle")}
+</p>
+    </section>
+
+    <section class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 mt-10 px-4">
+      
+      <!-- DATE CONTACT -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 border border-danube-grayLight">
+        <h2 class="text-2xl font-semibold text-danube-dark mb-4">
+          {t(lang, "contact.fields.h2")} 
+        </h2>
+
+        <div class="space-y-4 text-danube-grayDark">
+          <p>
+            <span class="font-medium text-danube-dark">{t(lang, "contact.fields.phone")} </span><br />
+            <a href={`tel:${phone}`} class="text-danube-blue hover:underline">{phone}</a>
+          </p>
+
+          <p>
+            <span class="font-medium text-danube-dark">{t(lang, "contact.fields.email")} </span><br />
+            <a href={`mailto:${email}`} class="text-danube-blue hover:underline">{email}</a>
+          </p>
+
+          <p>
+            <span class="font-medium text-danube-dark">{t(lang, "contact.fields.workHours")}</span><br />
+            {t(lang, "contact.fields.L-V")}<br/>
+            {t(lang, "contact.fields.W")}
+          </p>
+        </div>
+      </div>
+
+      <!-- FORMULAR -->
+      <form
+        class="bg-white rounded-2xl shadow-lg p-8 border border-danube-grayLight space-y-6"
+        method="POST"
+        action="/api/send-contact"
+      >
+        <h2 class="text-2xl font-semibold text-danube-dark mb-4">
+          {t(lang, "contact.fields.h2-msg")} 
+        </h2>
+
+        <div class="space-y-2">
+          <label class="text-sm font-medium">{t(lang, "contact.fields.name")} *</label>
+          <input type="text" name="name"
+            class="w-full px-4 py-3 border rounded-lg outline-none focus:ring-2 focus:ring-danube-blue"
+            required />
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-sm font-medium">{t(lang, "contact.fields.email")} *</label>
+          <input type="email" name="email"
+            class="w-full px-4 py-3 border rounded-lg outline-none focus:ring-2 focus:ring-danube-blue"
+            required />
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-sm font-medium">{t(lang, "contact.fields.phone")} *</label>
+          <input type="text" name="phone"
+            class="w-full px-4 py-3 border rounded-lg outline-none focus:ring-2 focus:ring-danube-blue"
+            required />
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-sm font-medium">{t(lang, "contact.fields.message")}</label>
+          <textarea
+            name="message"
+            rows="5"
+            class="w-full px-4 py-3 border rounded-lg outline-none focus:ring-2 focus:ring-danube-blue"
+            placeholder={t(lang, "contact.fields.placeholder")}
+          ></textarea>
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-sm font-medium">{t(lang, "contact.fields.upload")}</label>
+          <input type="file" name="attachment"
+            class="w-full border rounded-lg bg-danube-grayLight p-2" />
+        </div>
+
+        <!-- CAPTCHA -->
+        <input type="hidden" id="captchaToken" name="captchaToken" />
+
+        <button
+          type="submit"
+          class="bg-danube-blue text-white px-6 py-3 rounded-lg font-semibold hover:bg-danube-blueLight transition w-full">
+          {t(lang, "contact.submit")}
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <Footer lang={lang} />
+</BaseLayout>

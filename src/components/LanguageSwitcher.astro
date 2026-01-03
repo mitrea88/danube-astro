@@ -1,0 +1,27 @@
+---
+const lang = Astro.props.lang;        // limba curentă
+const url = Astro.url.pathname;       // ex: /ro/produse/wpr-8-et2
+
+const langs = [
+  { code: "ro", label: "RO", flag: "/flags/ro.svg" },
+  { code: "bg", label: "BG", flag: "/flags/bg.svg" },
+  { code: "hu", label: "HU", flag: "/flags/hu.svg" },
+  { code: "ua", label: "UA", flag: "/flags/ua.svg" }
+];
+
+const pathAfterLang = url.replace(`/${lang}`, "") || "/";
+---
+
+<div class="flex items-center gap-3">
+  {langs.map((l) => (
+    <a
+      href={`/${l.code}${pathAfterLang}`}
+      class={`flex items-center gap-1 px-2 py-1 rounded-md text-sm font-semibold transition ${
+        l.code === lang ? "bg-danube-blue text-white" : "text-gray-700 hover:bg-gray-100"
+      }`}
+    >
+      <img src={l.flag} alt={l.label} class="w-5 h-auto rounded-sm" />
+      <span>{l.label}</span>
+    </a>
+  ))}
+</div>

@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "centre-ingrijire-si-azile",
+    "name": {
+      "ro": "Centre de îngrijire și azile",
+      "bg": "Домове за грижи и старчески домове",
+      "hu": "Ápolási központok és idősek otthonai",
+      "ua": "Будинки догляду та будинки для літніх людей"
+    },
+    "description": {
+      "ro": "Soluții profesionale pentru spălarea și igienizarea lenjeriilor și uniformelor din centre de îngrijire, azile și cămine pentru vârstnici.",
+      "bg": "Професионални решения за пране и дезинфекция на спално бельо и униформи в домове за грижи, старчески домове и центрове за възрастни.",
+      "hu": "Professzionális megoldások az ápolási központokban, idősotthonokban és gondozóintézetekben használt textíliák és egyenruhák mosására és fertőtlenítésére.",
+      "ua": "Професійні рішення для прання та дезінфекції білизни та уніформи у будинках догляду, закладах для літніх людей та соціальних центрах."
+    },
+    "heroImage": "/images/sectors/centre_ingrijire_azile.png"
+  },
+  {
+    "slug": "hoteluri-si-pensiuni",
+    "name": {
+      "ro": "Hoteluri și pensiuni",
+      "bg": "Хотели и къщи за гости",
+      "hu": "Szállodák és panziók",
+      "ua": "Готелі та пансіони"
+    },
+    "description": {
+      "ro": "Soluții complete pentru gestionarea eficientă a rufelor în hoteluri, pensiuni și resorturi.",
+      "bg": "Цялостни решения за ефективно управление на прането в хотели, къщи за гости и курорти.",
+      "hu": "Teljes körű megoldások a szállodákban, panziókban és üdülőhelyeken keletkező textíliák hatékony kezelésére.",
+      "ua": "Комплексні рішення для ефективного управління білизною в готелях, пансіонах і курортах."
+    },
+    "heroImage": "/images/sectors/hoteluri_pensiuni.jpg"
+  },
+  {
+    "slug": "spitale-si-clinici",
+    "name": {
+      "ro": "Spitale și clinici",
+      "bg": "Болници и клиники",
+      "hu": "Kórházak és klinikák",
+      "ua": "Лікарні та клініки"
+    },
+    "description": {
+      "ro": "Echipamente și soluții profesionale pentru spălarea, dezinfectarea și gestionarea rufelor medicale în spitale, clinici și centre de tratament.",
+      "bg": "Професионално оборудване и решения за пране, дезинфекция и управление на медицински текстил в болници, клиники и лечебни центрове.",
+      "hu": "Professzionális berendezések és megoldások a kórházakban, klinikákban és egészségügyi központokban használt textíliák mosására, fertőtlenítésére és kezelésére.",
+      "ua": "Професійне обладнання та рішення для прання, дезінфекції та обробки медичної білизни в лікарнях, клініках і лікувальних центрах."
+    },
+    "heroImage": "/images/sectors/spitale_clinici.png"
+  },
+  {
+    "slug": "sectorul-naval",
+    "name": {
+      "ro": "Sectorul naval",
+      "bg": "Морски сектор",
+      "hu": "Tengeri szektor",
+      "ua": "Морський сектор"
+    },
+    "description": {
+      "ro": "Soluții compacte și durabile pentru spălătorii la bordul navelor, vaselor de croazieră și platformelor maritime.",
+      "bg": "Компактни и издръжливи решения за перални на борда на кораби, круизни линии и морски платформи.",
+      "hu": "Kompakt és tartós megoldások hajók, óceánjárók és tengeri platformák fedélzeti mosodái számára.",
+      "ua": "Компактні та надійні рішення для пралень на борту кораблів, круїзних лайнерів і морських платформ."
+    },
+    "heroImage": "/images/sectors/sectorul_naval.png"
+  },
+  {
+    "slug": "institutii-publice-armata-penitenciare",
+    "name": {
+      "ro": "Instituții publice, armată și penitenciare",
+      "bg": "Публични институции, армия и затвори",
+      "hu": "Közintézmények, hadsereg és börtönök",
+      "ua": "Державні установи, армія та пенітенціарні заклади"
+    },
+    "description": {
+      "ro": "Sisteme industriale fiabile pentru gestionarea volumelor mari de rufe în instituții publice, unități militare și centre de detenție.",
+      "bg": "Надеждни индустриални системи за управление на големи обеми пране в публични институции, военни звена и затвори.",
+      "hu": "Megbízható ipari rendszerek a közintézményekben, katonai egységekben és büntetés-végrehajtási intézetekben keletkező nagy mennyiségű textília kezelésére.",
+      "ua": "Надійні промислові системи для обробки великих обсягів білизни в державних установах, військових частинах та виправних установах."
+    },
+    "heroImage": "/images/sectors/institutii_publice.jpg"
+  },
+  {
+    "slug": "centre-sportive-sali-de-sport",
+    "name": {
+      "ro": "Centre sportive și săli de sport",
+      "bg": "Спортни центрове и фитнес зали",
+      "hu": "Sportközpontok és edzőtermek",
+      "ua": "Спортивні центри та спортзали"
+    },
+    "description": {
+      "ro": "Soluții eficiente pentru spălarea și întreținerea echipamentelor sportive, prosoapelor și textilelor din centre și săli de sport.",
+      "bg": "Ефективни решения за пране и поддръжка на спортно оборудване, кърпи и текстил в спортни центрове и фитнес зали.",
+      "hu": "Hatékony megoldások sportfelszerelések, törölközők és egyéb textíliák mosására és karbantartására sportközpontokban és edzőtermekben.",
+      "ua": "Ефективні рішення для прання та догляду за спортивним одягом, рушниками та текстилем у спортивних центрах та спортзалах."
+    },
+    "heroImage": "/images/sectors/centre_sportive_fitness.jpg"
+  },
+  {
+    "slug": "wellness-si-spa",
+    "name": {
+      "ro": "Wellness și spa",
+      "bg": "Уелнес и спа",
+      "hu": "Wellness és spa",
+      "ua": "Велнес та спа"
+    },
+    "description": {
+      "ro": "Echipamente profesionale pentru igienizarea și întreținerea prosoapelor, halatelor și textilelor din centre wellness și spa.",
+      "bg": "Професионално оборудване за почистване и поддръжка на кърпи, халати и текстил в уелнес и спа центрове.",
+      "hu": "Professzionális berendezések a wellness és spa központok törölközőinek, köpenyeinek és textíliáinak higiénikus tisztításához és karbantartásához.",
+      "ua": "Професійне обладнання для очищення та догляду за рушниками, халатами та текстилем у велнес і спа центрах."
+    },
+    "heroImage": "/images/sectors/wellness.jpg"
+  }
+]

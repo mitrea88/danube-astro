@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Header from "../../../components/Header.astro";
+import Footer from "../../../components/Footer.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import caseStudies from "../../../data/case-studies.json";
+
+export function getStaticPaths() {
+  const SUPPORTED_LANGS = ["ro", "bg", "hu", "ua"];
+  return SUPPORTED_LANGS.map((lang) => ({
+    params: { lang }
+  }));
+}
+
+const { lang } = Astro.params;
+---
+<BaseLayout>
+  <Header lang={lang} />
+
+  <Breadcrumbs
+    items={[
+      { label: "Acasă", href: `/${lang}/` },
+      { label: "Studii de caz", href: `/${lang}/studii-de-caz` }
+    ]}
+  />
+
+  <section class="max-w-4xl mx-auto px-6 py-16">
+    <h1 class="text-4xl font-bold mb-10">Studii de caz</h1>
+
+    <div class="grid gap-10">
+      {caseStudies.map((cs) => (
+        <a href={`/${lang}/studii-de-caz/${cs.slug}`} class="block hover:opacity-90">
+          <img src={cs.image} class="w-full rounded-xl shadow-lg mb-4" />
+          <h2 class="text-2xl font-semibold">
+            {cs.title[lang] ?? cs.title.ro}
+          </h2>
+          <p class="text-gray-600">
+            {cs.short?.[lang] ?? cs.short?.ro}
+          </p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <Footer lang={lang} />
+</BaseLayout>

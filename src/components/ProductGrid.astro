@@ -1,0 +1,62 @@
+---
+import { t } from "../utils/i18n.js";
+
+const lang = Astro.props.lang;
+const { products: propProducts, limit } = Astro.props;
+
+import allProducts from "../data/products.json";
+
+const products = propProducts || allProducts;
+const visibleProducts = limit ? products.slice(0, limit) : products;
+---
+
+<div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+  {visibleProducts.map((product: any) => (
+    <a
+      href={`/${lang}/produse/${product.slug}`}
+      data-product
+      data-name={product.name[lang]}
+      data-desc={product.shortDesc[lang] || ""}
+      data-cat={product.category}
+      class="group block bg-white rounded-2xl shadow-card hover:shadow-lg transition-all overflow-hidden"
+    >
+      <div class="relative h-64 overflow-hidden">
+        <img
+          src={product.image}
+          alt={product.name[lang]}
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+        />
+        <div class="absolute inset-0 bg-black/10 group-hover:bg-black/25 transition-colors"></div>
+      </div>
+
+      <div class="p-6">
+
+        <!-- CATEGORY + SUBCATEGORY (optional multilingv) -->
+        <div class="mb-3 flex flex-wrap gap-2 text-xs font-medium">
+          <span class="bg-danube-blue text-white px-2 py-1 rounded-md">
+            {product.categoryName ? product.categoryName[lang] : product.category}
+          </span>
+
+          {product.subcategoryName && (
+            <span class="bg-danube-light text-danube-dark px-2 py-1 rounded-md">
+              {product.subcategoryName[lang]}
+            </span>
+          )}
+        </div>
+
+        <h3 class="text-h4 font-semibold text-danube-dark mb-2">
+          {product.name[lang]}
+        </h3>
+
+        <p class="text-sm text-danube-gray-dark mb-3">
+          {product.shortDesc[lang]}
+        </p>
+
+        <p class="text-danube-blue font-semibold">
+          {product.price || t(lang, "products.requestPrice")}
+        </p>
+      </div>
+    </a>
+  ))}
+</div>

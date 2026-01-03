@@ -1,0 +1,53 @@
+---
+import { t } from "../utils/i18n.js";
+const lang = Astro.props.lang;
+---
+
+<footer class="bg-danube-dark text-white py-12 mt-20">
+  <div class="container mx-auto grid md:grid-cols-3 gap-10">
+
+    <!-- COL 1: LOGO & TEXT -->
+    <div>
+      <img
+        src="/images/logo/danube-logo-nou.png"
+        alt="Danube România"
+        class="h-12 mb-4"
+      />
+
+      <p class="text-sm text-danube-gray">
+        {t(lang, "footer.company")} – {t(lang, "footer.rights")}
+      </p>
+    </div>
+
+    <!-- COL 2: NAV MENU -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4">
+        {t(lang, "menu.home")}
+      </h3>
+
+      <ul class="space-y-2 text-sm">
+        <li><a href={`/${lang}/`} class="hover:text-danube-blue">{t(lang, "menu.home")}</a></li>
+        <li><a href={`/${lang}/sectoare`} class="hover:text-danube-blue">{t(lang, "menu.sectors")}</a></li>
+        <li><a href={`/${lang}/produse`} class="hover:text-danube-blue">{t(lang, "menu.products")}</a></li>
+        <li><a href={`/${lang}/despre`} class="hover:text-danube-blue">{t(lang, "menu.about")}</a></li>
+        <li><a href={`/${lang}/contact`} class="hover:text-danube-blue">{t(lang, "menu.contact")}</a></li>
+      </ul>
+    </div>
+
+    <!-- COL 3: CONTACT -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4">{t(lang, "menu.contact")}</h3>
+      <ul class="text-sm space-y-2">
+        <li>📍 România</li>
+        <li>📞 +40 XXX XXX XXX</li>
+        <li>✉️ contact@danube-romania.ro</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="text-center text-xs text-danube-gray mt-10">
+    © {new Date().getFullYear()} {t(lang, "footer.company")}. {t(lang, "footer.rights")}
+  </div>
+</footer>

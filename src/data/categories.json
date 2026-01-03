@@ -1,0 +1,534 @@
+[
+  {
+    "slug": "echipamente-profesionale",
+    "name": {
+      "ro": "Echipamente Profesionale",
+      "bg": "Професионално оборудване",
+      "hu": "Professzionális berendezések",
+      "ua": "Професійне обладнання"
+    },
+    "description": {
+      "ro": "Soluții compacte și eficiente pentru spălătorii mici și medii – ideale pentru hoteluri, clinici, saloane și facilități comerciale.",
+      "bg": "Компактни и ефективни решения за малки и средни перални – идеални за хотели, клиники, салони и търговски обекти.",
+      "hu": "Kompakt és hatékony megoldások kis- és közepes mosodák számára – ideális hoteleknek, klinikáknak, szalonoknak és kereskedelmi egységeknek.",
+      "ua": "Компактні та ефективні рішення для малих і середніх пралень – ідеально для готелів, клінік, салонів та комерційних об’єктів."
+    },
+    "bullets": {
+      "ro": [
+        "Eficiență energetică ridicată pentru costuri reduse",
+        "Construcție robustă pentru utilizare zilnică intensă",
+        "Design compact, ideal pentru spații limitate"
+      ],
+      "bg": [
+        "Висока енергийна ефективност и ниски разходи",
+        "Здрава конструкция за ежедневна интензивна работа",
+        "Компактен дизайн, подходящ за ограничени пространства"
+      ],
+      "hu": [
+        "Magas energiahatékonyság, alacsony üzemeltetési költségek",
+        "Masszív kialakítás intenzív napi használatra",
+        "Kompakt méret szűk helyekhez"
+      ],
+      "ua": [
+        "Висока енергоефективність і низькі витрати",
+        "Міцна конструкція для інтенсивного щоденного використання",
+        "Компактний дизайн для обмежених просторів"
+      ]
+    },
+    "seo": {
+      "ro": {
+        "title": "Echipamente Profesionale Danube – Spălătorii Comerciale",
+        "description": "Echipamente profesionale Danube pentru hoteluri, clinici și spălătorii comerciale. Durabile, eficiente și ușor de utilizat.",
+        "keywords": [
+          "echipamente profesionale",
+          "masini de spalat profesionale",
+          "uscatoare profesionale",
+          "spalatorii comerciale"
+        ]
+      },
+      "bg": {
+        "title": "Професионално оборудване Danube – Перални за хотели и клиники",
+        "description": "Професионално оборудване Danube за хотели, клиники и търговски перални. Надеждност и висока ефективност.",
+        "keywords": [
+          "професионално оборудване",
+          "професионални перални",
+          "професионални сушилни"
+        ]
+      },
+      "hu": {
+        "title": "Danube professzionális berendezések – mosodák számára",
+        "description": "Professzionális Danube berendezések hotelek, klinikák és kereskedelmi mosodák számára.",
+        "keywords": [
+          "professzionális berendezések",
+          "mosógépek",
+          "szárítógépek"
+        ]
+      },
+      "ua": {
+        "title": "Професійне обладнання Danube – для готелів і клінік",
+        "description": "Професійне обладнання Danube для готелів, клінік та комерційних пралень.",
+        "keywords": [
+          "професійне обладнання",
+          "пральні машини",
+          "сушарки"
+        ]
+      }
+    },
+    "image": "/images/categorii/Danube_profesional.png",
+    "subcategories": [
+      {
+        "slug": "masini-de-spalat-profesionale",
+        "name": {
+          "ro": "Mașini de spălat profesionale",
+          "bg": "Професионални перални машини",
+          "hu": "Professzionális mosógépek",
+          "ua": "Професійні пральні машини"
+        },
+        "description": {
+          "ro": "Mașini robuste, fiabile și eficiente pentru uz profesional intensiv.",
+          "bg": "Здрави, надеждни и ефективни перални машини за професионална употреба.",
+          "hu": "Masszív és megbízható mosógépek intenzív professzionális használatra.",
+          "ua": "Міцні та надійні пральні машини для інтенсивного професійного використання."
+        },
+        "bullets": {
+          "ro": [
+            "Consum redus de apă și energie",
+            "Control electronic precis",
+            "Construcție din inox pentru durabilitate"
+          ],
+          "bg": [
+            "Нисък разход на вода и енергия",
+            "Прецизен електронен контрол",
+            "Конструкция от неръждаема стомана"
+          ],
+          "hu": [
+            "Alacsony víz- és energiafogyasztás",
+            "Precíz elektronikus vezérlés",
+            "Rozsdamentes acél kivitel"
+          ],
+          "ua": [
+            "Низьке споживання води та енергії",
+            "Точний електронний контроль",
+            "Конструкція з нержавіючої сталі"
+          ]
+        },
+        "seo": {
+          "ro": {
+            "title": "Mașini de spălat profesionale Danube",
+            "description": "Mașini de spălat profesionale robuste și eficiente pentru uz intensiv.",
+            "keywords": [
+              "masini de spalat profesionale",
+              "echipamente spalatorie"
+            ]
+          },
+          "bg": {
+            "title": "Професионални перални Danube",
+            "description": "Надеждни професионални перални за интензивна работа.",
+            "keywords": [
+              "професионални перални",
+              "оборудване"
+            ]
+          },
+          "hu": {
+            "title": "Professzionális mosógépek Danube",
+            "description": "Erős és hatékony mosógépek nagy terheléshez.",
+            "keywords": [
+              "mosógépek",
+              "professzionális mosoda"
+            ]
+          },
+          "ua": {
+            "title": "Професійні пральні машини Danube",
+            "description": "Надійні пральні машини для інтенсивної професійної роботи.",
+            "keywords": [
+              "пральні машини",
+              "професійна пральня"
+            ]
+          }
+        },
+        "image": "/images/subcategorii/masini_de_spalat_profesionale_subcat_bg.png"
+      },
+      {
+        "slug": "uscatoare-profesionale",
+        "name": {
+          "ro": "Uscătoare profesionale",
+          "bg": "Професионални сушилни",
+          "hu": "Professzionális szárítógépek",
+          "ua": "Професійні сушарки"
+        },
+        "description": {
+          "ro": "Uscătoare performante cu flux de aer optimizat și consum redus.",
+          "bg": "Високоефективни сушилни с оптимизиран въздушен поток.",
+          "hu": "Nagy teljesítményű szárítók optimalizált légáramlással.",
+          "ua": "Високопродуктивні сушарки з оптимізованим повітряним потоком."
+        },
+        "bullets": {
+          "ro": [
+            "Timp redus de uscare",
+            "Control electronic al temperaturii",
+            "Durabilitate mare în utilizare intensivă"
+          ],
+          "bg": [
+            "Намалено време за сушене",
+            "Електронен контрол на температурата",
+            "Голяма издръжливост при интензивна работа"
+          ],
+          "hu": [
+            "Rövid szárítási idő",
+            "Elektronikus hőmérséklet-szabályzás",
+            "Tartós ipari kivitel"
+          ],
+          "ua": [
+            "Скорочений час сушіння",
+            "Електронне керування температурою",
+            "Висока зносостійкість"
+          ]
+        },
+        "seo": {
+          "ro": {
+            "title": "Uscătoare profesionale Danube",
+            "description": "Uscătoare profesionale eficiente, cu control precis și durabilitate ridicată.",
+            "keywords": [
+              "uscatoare profesionale",
+              "echipamente profesionale"
+            ]
+          },
+          "bg": {
+            "title": "Професионални сушилни Danube",
+            "description": "Ефективни професионални сушилни с висока надеждност.",
+            "keywords": [
+              "професионални сушилни",
+              "оборудване Danube"
+            ]
+          },
+          "hu": {
+            "title": "Professzionális szárítók Danube",
+            "description": "Professzionális szárítógépek nagy teljesítménnyel és hosszú élettartammal.",
+            "keywords": [
+              "szárítógépek",
+              "professzionális berendezések"
+            ]
+          },
+          "ua": {
+            "title": "Професійні сушарки Danube",
+            "description": "Ефективні та довговічні професійні сушарки.",
+            "keywords": [
+              "сушарки",
+              "професійне обладнання"
+            ]
+          }
+        },
+        "image": "/images/subcategorii/uscatoare_rufe_profesionale_subcat_bg.png"
+      }
+    ]
+  },
+
+  {
+  "slug": "echipamente-industriale",
+  "name": {
+    "ro": "Echipamente Industriale",
+    "bg": "Индустриално оборудване",
+    "hu": "Ipari berendezések",
+    "ua": "Промислове обладнання"
+  },
+  "description": {
+    "ro": "Gama completă de echipamente Danube pentru fluxuri mari de rufe — ideale pentru spălătorii industriale, spitale și unități de producție.",
+    "bg": "Пълна гама индустриално оборудване Danube за големи обеми – подходящо за индустриални перални, болници и производствени бази.",
+    "hu": "A Danube teljes ipari berendezésválasztéka nagy mennyiségű textilhez – ipari mosodák, kórházak és gyártóüzemek számára.",
+    "ua": "Повний спектр промислового обладнання Danube для великих обсягів — підходить для промислових пралень, лікарень та виробництв."
+  },
+  "bullets": {
+    "ro": [
+      "Performanță ridicată pentru fluxuri industriale",
+      "Construcție din inox pentru durabilitate maximă",
+      "Sisteme avansate de control și optimizare energetică"
+    ],
+    "bg": [
+      "Висока производителност за индустриални натоварвания",
+      "Конструкция от неръждаема стомана за максимална издръжливост",
+      "Разширени системи за контрол и енергийна оптимизация"
+    ],
+    "hu": [
+      "Magas teljesítmény ipari terhelésekhez",
+      "Rozsdamentes acél konstrukció maximális tartóssággal",
+      "Fejlett vezérlési és energiaoptimalizáló rendszerek"
+    ],
+    "ua": [
+      "Висока продуктивність для промислових навантажень",
+      "Нержавіюча конструкція для максимальної довговічності",
+      "Розширені системи керування та енергооптимізації"
+    ]
+  },
+  "seo": {
+    "ro": {
+      "title": "Echipamente Industriale Danube – Mașini Industriale Profesionale",
+      "description": "Descoperă gama industrială Danube pentru spălătorii cu volum mare: mașini industriale, uscătoare, calandre și sisteme Aquabac.",
+      "keywords": [
+        "echipamente industriale",
+        "masini industriale",
+        "uscatoare industriale",
+        "calandre industriale",
+        "aquabac"
+      ]
+    },
+    "bg": {
+      "title": "Индустриално оборудване Danube – Професионални машини",
+      "description": "Индустриални перални, сушилни, каландри и системи Aquabac за големи обеми пране.",
+      "keywords": [
+        "индустриално оборудване",
+        "индустриални перални",
+        "сушилни",
+        "каландри"
+      ]
+    },
+    "hu": {
+      "title": "Danube ipari berendezések – professzionális gépek",
+      "description": "Ipari mosógépek, szárítók, kalanderek és Aquabac rendszerek nagy teljesítményhez.",
+      "keywords": [
+        "ipari berendezések",
+        "mosógépek",
+        "szárítók",
+        "kalanderek"
+      ]
+    },
+    "ua": {
+      "title": "Промислове обладнання Danube – професійні машини",
+      "description": "Промислові пральні, сушарки, каландри та системи Aquabac для великих обсягів.",
+      "keywords": [
+        "промислове обладнання",
+        "промислові пральні",
+        "сушарки",
+        "каландри"
+      ]
+    }
+  },
+  "image": "/images/categorii/Danube_industrial.png",
+
+  "subcategories": [
+    {
+      "slug": "masini-de-spalat-industriale",
+      "name": {
+        "ro": "Mașini de spălat industriale",
+        "bg": "Индустриални перални машини",
+        "hu": "Ipari mosógépek",
+        "ua": "Промислові пральні машини"
+      },
+      "description": {
+        "ro": "Mașini robuste, de mare capacitate, concepute pentru utilizare continuă în fluxuri industriale.",
+        "bg": "Здрави перални с висок капацитет, предназначени за непрекъсната работа в индустриални процеси.",
+        "hu": "Nagy kapacitású, robusztus mosógépek folyamatos ipari használatra.",
+        "ua": "Потужні пральні машини великої місткості для безперервних промислових потоків."
+      },
+      "image": "/images/subcategorii/masini_de_spalat_industriale_subcat_bg.png"
+    },
+    {
+      "slug": "masini-cu-bariera-igienica",
+      "name": {
+        "ro": "Mașini cu barieră igienică",
+        "bg": "Перални машини с хигиенна бариера",
+        "hu": "Higiéniai gátas mosógépek",
+        "ua": "Пральні машини з гігієнічним бар'єром"
+      },
+      "description": {
+        "ro": "Echipamente destinate mediilor medicale, cu separare completă a circuitului de rufe curate și murdare.",
+        "bg": "Оборудване за медицински помещения със стриктно разделяне на чист и замърсен текстил.",
+        "hu": "Egészségügyi területekre tervezett gépek, teljes elkülönítéssel a tiszta és szennyezett textília között.",
+        "ua": "Обладнання для медичних закладів із повним розділенням чистих і брудних текстильних потоків."
+      },
+      "image": "/images/subcategorii/masini_de_spalat_cu_bariera_igienica_subcat_bg.png"
+    },
+    {
+      "slug": "uscatoare-industriale",
+      "name": {
+        "ro": "Uscătoare industriale",
+        "bg": "Индустриални сушилни",
+        "hu": "Ipari szárítógépek",
+        "ua": "Промислові сушарки"
+      },
+      "description": {
+        "ro": "Uscătoare de capacitate mare, cu tambur inversabil și control avansat al temperaturii.",
+        "bg": "Сушилни с голям капацитет, реверсивен барабан и прецизен температурен контрол.",
+        "hu": "Nagy kapacitású szárítók visszafordítható dobbal és fejlett hőmérséklet-szabályozással.",
+        "ua": "Великі промислові сушарки з реверсивним барабаном та точним контролем температури."
+      },
+      "image": "/images/subcategorii/uscatoare_rufe_industriale_subcat_bg.png"
+    },
+    {
+      "slug": "calandre-industriale",
+      "name": {
+        "ro": "Calandre industriale",
+        "bg": "Индустриални каландри",
+        "hu": "Ipari kalanderek",
+        "ua": "Промислові каландри"
+      },
+      "description": {
+        "ro": "Echipamente profesionale pentru finisarea textilă, ideale pentru hoteluri și spitale.",
+        "bg": "Професионални каландри за гладене на текстил – подходящи за хотели и болници.",
+        "hu": "Professzionális kalanderek textíliák vasalásához – ideális hotelek számára.",
+        "ua": "Професійні каландри для прасування текстилю – ідеальні для готелів та лікарень."
+      },
+      "image": "/images/subcategorii/calandre_industriale_subcat_bg.png"
+    },
+    {
+      "slug": "sisteme-recuperare-apa",
+      "name": {
+        "ro": "Sisteme de recuperare apă (Aquabac)",
+        "bg": "Системи за възстановяване на вода (Aquabac)",
+        "hu": "Vízvisszanyerő rendszerek (Aquabac)",
+        "ua": "Системи відновлення води (Aquabac)"
+      },
+      "description": {
+        "ro": "Sisteme inteligente pentru reducerea consumului de apă în spălătoriile industriale.",
+        "bg": "Интелигентни системи за намаляване на разхода на вода в индустриалните перални.",
+        "hu": "Intelligens vízvisszanyerő rendszerek ipari mosodák számára.",
+        "ua": "Розумні системи для зменшення споживання води в промислових пральнях."
+      },
+      "image": "/images/subcategorii/rezervoare_recuperare_apa_aquabac_subcat_bg.png"
+    },
+    {
+      "slug": "cabine-ozonare",
+      "name": {
+        "ro": "Cabine de ozonare",
+        "bg": "Озонови камери",
+        "hu": "Ózonkamrák",
+        "ua": "Озонові камери"
+      },
+      "description": {
+        "ro": "Cabine pentru dezinfectarea rapidă și eficientă a textilelor fără utilizare chimică.",
+        "bg": "Камери за бърза и ефективна дезинфекция на текстил без химикали.",
+        "hu": "Gyors és hatékony fertőtlenítő ózonkamrák vegyszerek nélkül.",
+        "ua": "Камери для швидкої та ефективної дезінфекції текстилю без хімікатів."
+      },
+      "image": "/images/subcategorii/cabine_ozonare_subcat_bg.png"
+    },
+    {
+  "slug": "mese-de-scos-pete",
+  "name": {
+    "ro": "Mese de scos pete",
+    "bg": "Маси за премахване на петна",
+    "hu": "Folteltávolító asztalok",
+    "ua": "Стійки для видалення плям"
+  },
+  "description": {
+    "ro": "Echipamente profesionale pentru tratarea petelor dificile înainte de procesul de spălare.",
+    "bg": "Професионално оборудване за третиране на упорити петна преди измиване.",
+    "hu": "Professzionális berendezések makacs foltok előkezeléséhez mosás előtt.",
+    "ua": "Професійне обладнання для обробки складних плям перед пранням."
+  },
+  "image": "/images/subcategorii/mese_de_scos_pete_subcat_bg.png"
+},
+{
+  "slug": "cabine-de-finisare",
+  "name": {
+    "ro": "Cabine de finisare",
+    "bg": "Кабини за довършване",
+    "hu": "Finiselő kabinok",
+    "ua": "Кабіни для фінішування"
+  },
+  "description": {
+    "ro": "Cabine specializate pentru finisarea și uscarea uniformă a articolelor textile.",
+    "bg": "Специализирани кабини за довършване и равномерно изсушаване на текстил.",
+    "hu": "Speciális kabinok textíliák finiseléséhez és egyenletes szárításához.",
+    "ua": "Спеціалізовані кабіни для фінішування та рівномірного сушіння текстилю."
+  },
+  "image": "/images/subcategorii/forme_de_finisare_subcat_bg.png"
+},
+{
+  "slug": "accesorii-spalatorii-industriale",
+  "name": {
+    "ro": "Accesorii spălătorii industriale",
+    "bg": "Аксесоари за индустриални перални",
+    "hu": "Ipari mosodai kiegészítők",
+    "ua": "Аксесуари для промислових пралень"
+  },
+  "description": {
+    "ro": "Accesorii esențiale pentru operarea eficientă a spălătoriilor industriale.",
+    "bg": "Основни аксесоари за ефективната работа на индустриални перални.",
+    "hu": "Alapvető kiegészítők az ipari mosodák hatékony működéséhez.",
+    "ua": "Основні аксесуари для ефективної роботи промислових пралень."
+  },
+  "image": "/images/subcategorii/accesorii_spalatorie_subcat_bg.png"
+}
+
+  ]
+}
+,
+
+  {
+    "slug": "echipamente-self-service",
+    "name": {
+      "ro": "Echipamente Self-Service",
+      "bg": "Самообслужващо оборудване",
+      "hu": "Self-service berendezések",
+      "ua": "Обладнання Self-Service"
+    },
+    "description": {
+      "ro": "Soluții moderne pentru spălătorii self-service – fiabilitate, ergonomie și întreținere redusă.",
+      "bg": "Модерни решения за перални за самообслужване – надеждност, ергономия и лесна поддръжка.",
+      "hu": "Modern megoldások self-service mosodák számára – megbízhatóság, ergonómia és alacsony karbantartás.",
+      "ua": "Сучасні рішення для пралень самообслуговування – надійність, ергономіка та мінімальне обслуговування."
+    },
+    "bullets": {
+      "ro": [
+        "Conectivitate modernă și sisteme de plată integrate",
+        "Design robust anti-vandalism",
+        "Consum redus și durată mare de viață"
+      ],
+      "bg": [
+        "Модерна свързаност и интегрирани платежни системи",
+        "Здрава конструкция против вандализъм",
+        "Нисък разход и дълъг живот"
+      ],
+      "hu": [
+        "Modern csatlakozási lehetőségek és integrált fizetési rendszer",
+        "Vandálbiztos kialakítás",
+        "Alacsony fogyasztás és hosszú élettartam"
+      ],
+      "ua": [
+        "Сучасна підключуваність і інтегровані платіжні системи",
+        "Антивандальна конструкція",
+        "Низьке споживання та тривалий термін служби"
+      ]
+    },
+    "seo": {
+      "ro": {
+        "title": "Echipamente Self-Service Danube",
+        "description": "Mașini și uscătoare profesionale pentru spălătorii self-service moderne.",
+        "keywords": [
+          "self service",
+          "uscatoare self service",
+          "spalatorie moderna"
+        ]
+      },
+      "bg": {
+        "title": "Оборудване за перални за самообслужване Danube",
+        "description": "Професионални машини за модерни перални за самообслужване.",
+        "keywords": [
+          "самообслужване",
+          "перални",
+          "оборудване"
+        ]
+      },
+      "hu": {
+        "title": "Danube self-service berendezések",
+        "description": "Professzionális gépek self-service mosodák számára.",
+        "keywords": [
+          "self service",
+          "mosoda",
+          "szárító"
+        ]
+      },
+      "ua": {
+        "title": "Обладнання Self-Service Danube",
+        "description": "Професійні машини та сушарки для пралень самообслуговування.",
+        "keywords": [
+          "self service",
+          "сушарка",
+          "пральня"
+        ]
+      }
+    },
+    "image": "/images/categories/echipamente-self-service.jpg",
+    "subcategories": []
+  }
+]

@@ -1,0 +1,142 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { t } from "../../utils/i18n.js";
+
+const lang = Astro.params.lang;
+
+export function getStaticPaths() {
+  const langs = ["ro", "bg", "hu", "ua"];
+  return langs.map((lang) => ({ params: { lang } }));
+}
+// Trads în i18n:
+// contact (deja)
+// about: { title, intro, historyTitle, missionTitle, whyTitle, ecoTitle, romaniaTitle }
+
+---
+
+<BaseLayout lang={lang} title={t(lang, "menu.about") + " – Danube România"}>
+  <Header lang={lang} />
+
+  <Breadcrumbs
+    items={[
+      { label: t(lang, "menu.home"), href: `/${lang}` },
+      { label: t(lang, "menu.about") }
+    ]}
+  />
+
+  <main class="bg-white py-16">
+
+    <!-- INTRO -->
+    <section class="container max-w-5xl mx-auto px-4 mb-20">
+      <h1 class="text-4xl font-bold text-danube-dark mb-6">
+        {t(lang, "about.title")}
+      </h1>
+
+      <p class="text-lg text-danube-grayDark leading-relaxed max-w-3xl">
+        {t(lang, "about.intro")}
+      </p>
+    </section>
+
+    <!-- ISTORIE -->
+    <section class="container max-w-5xl mx-auto px-4 mb-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-semibold text-danube-dark mb-4">
+          {t(lang, "about.historyTitle")}
+        </h2>
+        <p class="text-danube-grayDark leading-relaxed">
+          {t(lang, "about.historyText")}
+        </p>
+      </div>
+
+      <img
+        src="/images/about/history.jpg"
+        alt="Danube International"
+        class="rounded-2xl shadow-lg object-cover w-full h-80"
+      />
+    </section>
+
+    <!-- MISIUNE -->
+    <section class="bg-danube-light py-20">
+      <div class="container max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+        <img
+          src="/images/about/mission.jpg"
+          alt="Misiunea Danube"
+          class="rounded-2xl shadow-lg object-cover w-full h-80"
+        />
+
+        <div>
+          <h2 class="text-3xl font-semibold text-danube-dark mb-4">
+            {t(lang, "about.missionTitle")}
+          </h2>
+          <p class="text-danube-grayDark leading-relaxed">
+            {t(lang, "about.missionText")}
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DE CE NOI? -->
+    <section class="container max-w-5xl mx-auto px-4 py-20">
+      <h2 class="text-3xl font-semibold text-danube-dark mb-6">
+        {t(lang, "about.whyTitle")}
+      </h2>
+
+      <p class="text-danube-grayDark leading-relaxed mb-10">
+        {t(lang, "about.whyText")}
+      </p>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-white p-6 rounded-xl shadow-md border">
+          <h3 class="text-lg font-semibold text-danube-dark mb-2">
+            {t(lang, "about.why1")}
+          </h3>
+          <p class="text-danube-grayDark">{t(lang, "about.why1text")}</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-md border">
+          <h3 class="text-lg font-semibold text-danube-dark mb-2">
+            {t(lang, "about.why2")}
+          </h3>
+          <p class="text-danube-grayDark">{t(lang, "about.why2text")}</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-md border">
+          <h3 class="text-lg font-semibold text-danube-dark mb-2">
+            {t(lang, "about.why3")}
+          </h3>
+          <p class="text-danube-grayDark">{t(lang, "about.why3text")}</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ECOLOGIE -->
+    <section class="bg-danube-light py-20">
+      <div class="container max-w-5xl mx-auto px-4">
+        <h2 class="text-3xl font-semibold text-danube-dark mb-4">
+          {t(lang, "about.ecoTitle")}
+        </h2>
+        <p class="text-danube-grayDark leading-relaxed">
+          {t(lang, "about.ecoText")}
+        </p>
+      </div>
+    </section>
+
+    <!-- ROMÂNIA -->
+    <section class="container max-w-5xl mx-auto px-4 py-20">
+      <h2 class="text-3xl font-semibold text-danube-dark mb-4">
+        {t(lang, "about.romaniaTitle")}
+      </h2>
+      <p class="text-danube-grayDark leading-relaxed">
+        {t(lang, "about.romaniaText")}
+      </p>
+    </section>
+
+  </main>
+
+  <Footer lang={lang} />
+</BaseLayout>

@@ -1,0 +1,16 @@
+:root {
+  --danube-blue: #0071CE;
+  --danube-blue-light: #3393E0;
+  --danube-blue-dark: #0057A1;
+  --danube-dark: #003B70;
+  --danube-light: #E5F1FA;
+  --danube-accent: #2DA44E;
+  --danube-accent-hover: #24853E;
+  --danube-gray-light: #F5F7FA;
+  --danube-gray-dark: #4A4A4A;
+}
+
+h1 { @apply text-h1 text-danube-dark font-bold; }
+h2 { @apply text-h2 text-danube-blue font-semibold; }
+h3 { @apply text-h3 text-danube-dark font-medium; }
+p  { @apply text-base text-danube-gray-dark; }

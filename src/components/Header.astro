@@ -1,0 +1,134 @@
+---
+const lang = Astro.props.lang;
+
+import LanguageSwitcher from "./LanguageSwitcher.astro";
+import { t } from "../utils/i18n.js";
+
+// încărcăm soluțiile pe limba actuală
+const solutii = (await import(`../data/solutii/solutii.${lang}.json`)).default;
+---
+
+<header class="w-full bg-white shadow-sm relative z-[2000]">
+  <div class="container flex items-center justify-between py-4">
+
+    <!-- LOGO -->
+    <a href={`/${lang}/`} class="flex items-center gap-3">
+      <img src="/images/logo/danube-logo-nou.png" alt="Danube România" class="h-10 w-auto" />
+    </a>
+
+    <!-- NAV -->
+    <nav class="hidden md:flex items-center gap-8 relative">
+
+      <!-- ACASĂ -->
+      <a href={`/${lang}/`} class="text-danube-dark hover:text-danube-blue font-medium">
+        {t(lang, "menu.home")}
+      </a>
+
+      <!-- SOLUȚII – MEGA MENU -->
+      <div class="relative group">
+        <button class="text-danube-dark hover:text-danube-blue font-medium flex items-center gap-2">
+          {solutii.title}
+          <svg width="14" height="14">
+            <path fill="currentColor" d="M5 7l5 5 5-5H5z" />
+          </svg>
+        </button>
+
+        <!-- MEGA MENU -->
+        <div
+          class="absolute left-1/2 -translate-x-1/2 top-full mt-4 w-[650px]
+                 bg-white shadow-2xl rounded-2xl p-8 grid grid-cols-3 gap-6
+                 opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                 transition-all duration-300 z-[5000]"
+        >
+          {Object.keys(solutii)
+            .filter(k => k !== "title")
+            .map(slug => (
+            <a
+              href={`/${lang}/solutii/${solutii[slug].slug_local}`}
+              class="flex flex-col items-center gap-3 p-4 rounded-xl hover:bg-gray-100 transition"
+            >
+              <div class="w-20 h-20 bg-danube-light rounded-2xl flex items-center justify-center">
+                <img src={`/images/solutii/${solutii[slug].slug_local}/icon.png` }
+                     alt={solutii[slug].name}
+                     class="w-20 h-20 object-contain" />
+              </div>
+
+              <span class="text-base font-semibold text-danube-dark text-center leading-tight">
+                {solutii[slug].name}
+              </span>
+
+              <span class="text-xs text-gray-600 text-center">
+                {solutii[slug].short.slice(0, 70)}…
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <!-- SECTOARE -->
+      <a href={`/${lang}/sectoare`} class="text-danube-dark hover:text-danube-blue font-medium">
+        {t(lang, "menu.sectors")}
+      </a>
+
+      <!-- PRODUSE -->
+      <a href={`/${lang}/produse`} class="text-danube-dark hover:text-danube-blue font-medium">
+        {t(lang, "menu.products")}
+      </a>
+
+      <!-- DESPRE (cu submeniu) -->
+      <div class="relative group">
+        <button class="text-danube-dark hover:text-danube-blue font-medium flex items-center gap-2">
+          {t(lang, "menu.about")}
+          <svg width="14" height="14">
+            <path fill="currentColor" d="M5 7l5 5 5-5H5z" />
+          </svg>
+        </button>
+
+        <!-- SUBMENIU -->
+        <div
+          class="absolute left-0 top-full mt-3 bg-white shadow-xl rounded-xl py-3 min-w-[220px]
+                 opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                 transition-all duration-200 z-[4000]"
+        >
+          <a href={`/${lang}/despre`}
+             class="block px-5 py-2 text-danube-dark hover:bg-gray-100">
+            Despre Danube
+          </a>
+
+          <a href={`/${lang}/studii-de-caz`}
+             class="block px-5 py-2 text-danube-dark hover:bg-gray-100">
+            Studii de caz
+          </a>
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <a href={`/${lang}/contact`} class="text-danube-dark hover:text-danube-blue font-medium">
+        {t(lang, "menu.contact")}
+      </a>
+
+    </nav>
+
+    <!-- CTA -->
+    <a
+      href={`/${lang}/contact`}
+      class="hidden md:inline-block bg-danube-blue hover:bg-danube-blueLight text-white px-5 py-2 rounded-xl font-medium transition"
+    >
+      {t(lang, "buttons.quote")}
+    </a>
+
+    <!-- LANGUAGE SWITCHER -->
+    <div class="hidden md:flex">
+      <LanguageSwitcher lang={lang} />
+    </div>
+
+    <!-- MENU MOBILE -->
+    <button
+      class="md:hidden flex items-center justify-center w-10 h-10 text-danube-blue focus:outline-none"
+      aria-label="Meniu"
+    >
+      ☰
+    </button>
+
+  </div>
+</header>

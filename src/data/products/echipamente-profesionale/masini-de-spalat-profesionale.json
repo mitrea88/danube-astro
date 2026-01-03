@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "wpr-8-et2",
+    "images": [
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WPR-8-ET2.png",
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WF-8-10_danube_opl_281px.png",
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WF-8-10_lat_recuperacion_281px.png",
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WP-S-8-10-TP2_DOBLE_lat_opl_281px.png"
+    ],
+    "price": "—",
+    "sector": ["hoteluri", "self-service", "sport", "camping"],
+    "name": {
+      "ro": "WPR-8 ET2",
+      "bg": "WPR-8 ET2",
+      "hu": "WPR-8 ET2",
+      "ua": "WPR-8 ET2"
+    },
+    "shortDesc": {
+      "ro": "Mașină de spălat profesională 8 kg cu factor G 450 și control ET2.",
+      "bg": "Професионална пералня 8 кг с фактор G 450 и контрол ET2.",
+      "hu": "8 kg professzionális mosógép G450 és ET2 vezérléssel.",
+      "ua": "Пральна машина 8 кг із G450 та керуванням ET2."
+    },
+    "longDesc": {
+      "ro": "Model profesional suspendat, fără ancorare la sol, cu tambur inox AISI-304, control ET2 tactil de 4,3”, cicluri scurte, consum redus și funcție Wet Cleaning standard.",
+      "bg": "Професионален модел без монтаж към пода, с барабан от неръждаема стомана AISI-304, сензорен контрол ET2 4,3”, кратки цикли и ниска консумация.",
+      "hu": "Professzionális felfüggesztett modell padló rögzítés nélkül, AISI-304 inox dobbal, 4,3” érintőképernyős ET2 vezérléssel, rövid ciklusokkal és alacsony fogyasztással.",
+      "ua": "Професійна підвісна машина без кріплення до підлоги, барабан з AISI-304, сенсорне керування ET2 4,3”, короткі цикли та низьке споживання."
+    },
+    "specs": {
+      "capacity_kg": "8–9 kg",
+      "volume_l": 80,
+      "speed_rpm": "50 / 1250",
+      "g_factor": 450,
+      "heating_kw": 6,
+      "motor_kw": 0.75,
+      "noise_db": "<70",
+      "drain": "VANĂ / POMPĂ",
+      "dimensions_mm": {
+        "width": 680,
+        "depth": 698,
+        "height": 1040
+      },
+      "weight_kg": 150
+    }
+  },
+  {
+    "slug": "wpr-10-et2",
+    "images": [
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WPR-8-ET2.png",
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WF-8-10_danube_opl_281px.png",
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WF-8-10_lat_recuperacion_281px.png",
+      "/images/echipamente-profesionale/masini-de-spalat-profesionale/WP-S-8-10-TP2_DOBLE_lat_opl_281px.png"
+    ],
+    "price": "—",
+    "sector": ["hoteluri", "self-service", "sport", "camping", "clinici"],
+    "name": {
+      "ro": "WPR-10 ET2",
+      "bg": "WPR-10 ET2",
+      "hu": "WPR-10 ET2",
+      "ua": "WPR-10 ET2"
+    },
+    "shortDesc": {
+      "ro": "Mașină de spălat profesională 10 kg cu factor G 450 și control ET2.",
+      "bg": "Професионална пералня 10 кг с фактор G 450 и контрол ET2.",
+      "hu": "10 kg professzionális mosógép G450 és ET2 vezérléssel.",
+      "ua": "Пральна машина 10 кг із G450 та керуванням ET2."
+    },
+    "longDesc": {
+      "ro": "Model profesional suspendat, cu tambur inox AISI-304 și control ET2 cu ecran tactil 4,3”. Oferă consum redus, conectivitate IoT, 8 semnale pentru pompe dozatoare și funcție Wet Cleaning.",
+      "bg": "Професионален модел, с висящ монтаж, барабан от AISI-304 и ET2 сензорен панел 4,3”. Ниска консумация, IoT, 8 сигнала за дозиращи помпи и Wet Cleaning.",
+      "hu": "Professzionális függesztett modell AISI-304 inox dobbal és 4,3” ET2 érintőképernyős vezérléssel. Alacsony fogyasztás, IoT, 8 adagolójel és Wet Cleaning.",
+      "ua": "Професійна підвісна машина з барабаном AISI-304 та сенсорним керуванням ET2 4,3”. Низьке споживання, IoT, 8 сигналів для дозаторів та Wet Cleaning."
+    },
+    "specs": {
+      "capacity_kg": "10–11 kg",
+      "volume_l": 100,
+      "speed_rpm": "50 / 1250",
+      "g_factor": 450,
+      "heating_kw": 6,
+      "motor_kw": 0.75,
+      "noise_db": "<70",
+      "drain": "VANĂ / POMPĂ",
+      "dimensions_mm": {
+        "width": 680,
+        "depth": 742,
+        "height": 1040
+      },
+      "weight_kg": 155
+    }
+  }
+]

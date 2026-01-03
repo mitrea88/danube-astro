@@ -1,0 +1,91 @@
+---
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import Header from "../../../../components/Header.astro";
+import Footer from "../../../../components/Footer.astro";
+import { t } from "../../../../utils/i18n.js";
+
+import categories from "../../../../data/categories.json";
+
+type Lang = "ro" | "bg" | "hu" | "ua";
+
+export function getStaticPaths() {
+  const langs: Lang[] = ["ro", "bg", "hu", "ua"];
+  const paths = [];
+
+  for (const lang of langs) {
+    for (const cat of categories) {
+      for (const sub of cat.subcategories) {
+        paths.push({
+          params: { lang, categorie: cat.slug, subcategorie: sub.slug }
+        });
+      }
+    }
+  }
+
+  return paths;
+}
+
+const { lang, categorie, subcategorie } = Astro.params;
+const safeLang = (lang || "ro") as Lang;
+
+// verificăm categoria
+const category = categories.find(c => c.slug === categorie);
+if (!category) return Astro.redirect(`/${safeLang}/produse`);
+
+// verificăm subcategoria
+const subcat = category.subcategories.find(s => s.slug === subcategorie);
+if (!subcat) return Astro.redirect(`/${safeLang}/produse/${categorie}`);
+
+// încărcăm JSON-ul pentru subcategorie
+let products: any[] = [];
+
+try {
+  const module = await import(
+    `../../../../data/products/${categorie}/${subcategorie}.json`
+  );
+  products = module.default;
+} catch (err) {
+  console.warn("⚠️ Nu există JSON pentru:", categorie, subcategorie);
+  products = [];
+}
+---
+<BaseLayout lang={safeLang}>
+  <Header lang={safeLang} />
+
+  <main class="container py-20">
+    <h1 class="text-display font-bold text-danube-dark mb-10">
+      {subcat.name[safeLang]}
+    </h1>
+
+    {products.length > 0 ? (
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        {products.map((p: any) => (
+          <a
+            href={`/${safeLang}/produse/${categorie}/${subcategorie}/${p.slug}`}
+            class="block bg-white rounded-xl shadow-card overflow-hidden hover:shadow-lg transition"
+          >
+            <img
+              src={p.images?.[0] ?? ""}
+              alt={p.name[safeLang]}
+              class="h-56 w-full object-contain bg-danube-grayLight"
+              loading="lazy"
+            />
+            <div class="p-6">
+              <h3 class="text-h4 font-semibold">{p.name[safeLang]}</h3>
+              <p class="text-sm text-danube-gray-dark">
+                {p.shortDesc[safeLang]}
+              </p>
+              <p class="text-danube-blue font-semibold mt-2">{p.price}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    ) : (
+      <p class="text-center text-danube-gray-dark text-lg py-20">
+        {t(safeLang, "messages.noProducts")}
+      </p>
+    )}
+  </main>
+
+  <Footer lang={safeLang} />
+</BaseLayout>

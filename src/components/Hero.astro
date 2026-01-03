@@ -1,0 +1,43 @@
+---
+import { t } from "../utils/i18n.js";
+
+const lang = Astro.props.lang;
+
+const title = t(lang, "sections.heroTitle");
+const subtitle = t(lang, "sections.heroSubtitle");
+const ctaLabel = t(lang, "buttons.viewProducts");
+const ctaLink = `/${lang}/produse`;
+
+// link către videoclipul tău (format ideal .mp4 h264)
+const video = "/videos/hero.mp4";
+---
+<section class="relative w-full bg-black text-white overflow-hidden">
+
+  <!-- VIDEO BACKGROUND -->
+  <video
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+    src={video}
+    class="absolute inset-0 w-full h-full object-cover opacity-70"
+  ></video>
+
+  <!-- OVERLAY -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <!-- TEXT + CTA -->
+  <div class="relative container flex flex-col items-center justify-center text-center py-32 md:py-40">
+    <h1 class="text-display mb-6 font-bold drop-shadow-lg">{title}</h1>
+    <p class="text-h4 md:w-3/4 text-danube-light mb-10">{subtitle}</p>
+
+    <a
+      href={ctaLink}
+      class="bg-danube-blue hover:bg-danube-blueLight text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all shadow-md"
+    >
+      {ctaLabel}
+    </a>
+  </div>
+
+</section>

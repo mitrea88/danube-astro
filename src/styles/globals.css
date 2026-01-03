@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+nav[aria-label="breadcrumb"] a {
+  font-weight: 500;
+}
+
+.subcat-btn.active {
+  transform: scale(1.05);
+}
+
+section.relative {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center center;
+  transition: background-position 0.3s ease;
+}
+
+.bubble {
+  position: absolute;
+  bottom: -40px;
+  width: 12px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  animation: rise 3s linear forwards;
+  filter: blur(1px);
+}
+
+.bubble-offer {
+  backdrop-filter: blur(4px);
+  border: 2px solid rgba(255,255,255,0.4);
+}
+#water-flow {
+  background-size: 100% auto;
+  mix-blend-mode: screen;
+}
+
+#water-canvas {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.water-stream {
+  position: absolute;
+  top: -150%;
+  height: 300%;
+  background: rgba(255, 255, 255, 0.35);
+  filter: blur(2px);
+  animation: waterFall linear forwards;
+}
+
+#water-canvas {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  inset: 0;
+  z-index: 12000;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: screen;
+}
+
+
+
+@keyframes waterFall {
+  0% { transform: translateY(0); opacity: 0.8; }
+  80% { opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+
+@keyframes rise {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0.4;
+  }
+  70% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-120vh) scale(1.4);
+    opacity: 0;
+  }
+}

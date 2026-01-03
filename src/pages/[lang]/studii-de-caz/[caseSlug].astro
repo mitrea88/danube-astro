@@ -1,0 +1,92 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Header from "../../../components/Header.astro";
+import Footer from "../../../components/Footer.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import caseStudies from "../../../data/case-studies.json";
+
+export function getStaticPaths() {
+  const SUPPORTED_LANGS = ["ro", "bg", "hu", "ua"];
+  return SUPPORTED_LANGS.flatMap((lang) =>
+    caseStudies.map((cs) => ({
+      params: { lang, caseSlug: cs.slug },
+    }))
+  );
+}
+
+const { lang, caseSlug } = Astro.params;
+const cs = caseStudies.find((c) => c.slug === caseSlug);
+
+if (!cs) {
+  throw new Error(`Case study '${caseSlug}' not found.`);
+}
+---
+<BaseLayout>
+  <Header lang={lang} />
+
+  <Breadcrumbs
+    items={[
+      { label: "Acasă", href: `/${lang}/` },
+      { label: "Studii de caz", href: `/${lang}/studii-de-caz` },
+      { label: cs.title[lang] ?? cs.title.ro },
+    ]}
+  />
+
+  <section class="max-w-4xl mx-auto px-6 py-16">
+    <img
+      src={cs.image}
+      class="w-full h-80 object-cover rounded-2xl shadow mb-10"
+      alt={cs.title[lang] ?? cs.title.ro}
+    />
+
+    <h1 class="text-4xl font-bold mb-8">
+      {cs.title[lang] ?? cs.title.ro}
+    </h1>
+
+    <p class="text-lg text-gray-800 leading-relaxed mb-12">
+      {cs.desc?.[lang] ?? cs.desc?.ro}
+    </p>
+
+    {cs.gallery?.length > 0 && (
+      <section class="mt-16">
+        <h2 class="text-3xl font-bold mb-6">Galerie foto</h2>
+
+        <div id="cs-gallery" class="flex gap-4 overflow-x-auto snap-x pb-4">
+          {cs.gallery.map((img) => (
+            <img
+              src={img}
+              class="w-72 h-48 object-cover rounded-xl snap-center cursor-pointer shadow"
+              onclick={`openCSFull('${img}')`}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div
+    id="cs-fullscreen"
+    class="fixed inset-0 bg-black/80 hidden items-center justify-center z-[3000]"
+  >
+    <img
+      id="cs-fs-img"
+      class="max-w-[90%] max-h-[90%] rounded-xl shadow-2xl"
+    />
+  </div>
+
+  <script>
+    function openCSFull(src) {
+      const fs = document.getElementById("cs-fullscreen");
+      const img = document.getElementById("cs-fs-img");
+      img.src = src;
+      fs.classList.remove("hidden");
+    }
+    document.getElementById("cs-fullscreen")
+      .addEventListener("click", () => {
+        document.getElementById("cs-fullscreen").classList.add("hidden");
+      });
+  </script>
+
+  <Footer lang={lang} />
+</BaseLayout>

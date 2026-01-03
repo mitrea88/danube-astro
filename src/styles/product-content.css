@@ -1,0 +1,31 @@
+@layer components {
+  .product-content h2,
+  .product-content h2 * {
+    @apply text-h3 text-danube-dark mt-10 mb-4 font-semibold;
+  }
+
+  .product-content h3,
+  .product-content h3 * {
+    @apply text-h4 text-danube-dark mt-8 mb-3 font-semibold;
+  }
+
+  .product-content p,
+  .product-content p * {
+    @apply text-base text-danube-gray-dark leading-relaxed;
+  }
+
+  .product-content ul,
+  .product-content ul * {
+    @apply list-disc pl-6 space-y-2;
+  }
+
+  .product-content li,
+  .product-content li * {
+    @apply text-base text-danube-gray-dark;
+  }
+
+  .product-content strong,
+  .product-content strong * {
+    @apply font-semibold text-danube-dark;
+  }
+}

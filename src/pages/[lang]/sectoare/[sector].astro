@@ -1,0 +1,81 @@
+---
+import Header from "../../../components/Header.astro";
+import Footer from "../../../components/Footer.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import ProductGrid from "../../../components/ProductGrid.astro";
+import sectors from "../../../data/sectors.json";
+import products from "../../../data/products.json";
+
+export async function getStaticPaths() {
+  const langs = ["ro", "bg", "hu", "ua"];
+  return langs.flatMap((lang) =>
+    sectors.map((s) => ({
+      params: { lang, sector: s.slug },
+    }))
+  );
+}
+
+const { lang, sector } = Astro.params;
+const safeLang = lang || "ro";
+
+const currentSector = sectors.find((s) => s.slug === sector);
+
+const sectorProducts = products.filter((p) =>
+  p.sector.includes(currentSector?.slug ?? "")
+);
+---
+
+<BaseLayout lang={safeLang}>
+  <Header lang={safeLang} />
+
+  <Breadcrumbs
+    items={[
+      { label: "Acasă", href: `/${safeLang}` },
+      { label: "Sectoare", href: `/${safeLang}/sectoare` },
+      { label: currentSector?.name?.[safeLang] }
+    ]}
+  />
+
+  <main>
+    <section class="relative bg-danube-dark text-white">
+
+      {currentSector?.heroImage && (
+        <img
+          src={currentSector.heroImage}
+          alt={currentSector.name?.[safeLang]}
+          class="absolute inset-0 w-full h-full object-cover opacity-50"
+          loading="lazy"
+        />
+      )}
+
+      <div class="relative container text-center py-32">
+        <h1 class="text-display font-bold mb-4">
+          {currentSector?.name?.[safeLang]}
+        </h1>
+
+        <p class="text-h4 text-danube-light max-w-3xl mx-auto">
+          {currentSector?.description?.[safeLang] ?? ""}
+        </p>
+      </div>
+    </section>
+
+    <section class="bg-white py-20">
+      <div class="container">
+        <h2 class="text-h2 text-danube-dark text-center mb-12">
+          Produse dedicate
+        </h2>
+
+        {sectorProducts.length > 0 ? (
+          <ProductGrid products={sectorProducts} lang={safeLang} />
+        ) : (
+          <p class="text-center text-danube-gray-dark">
+            Momentan nu există produse afișate pentru acest sector.
+          </p>
+        )}
+      </div>
+    </section>
+  </main>
+
+  <Footer lang={safeLang} />
+</BaseLayout>

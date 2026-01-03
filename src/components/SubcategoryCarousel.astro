@@ -1,0 +1,61 @@
+---
+const { subcategories, lang, categorySlug } = Astro.props;
+---
+
+<style>
+.carousel-container {
+  scroll-behavior: smooth;
+}
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+</style>
+
+<div class="relative">
+  
+  <!-- Arrows -->
+  <button type="button"
+    class="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md px-3 py-2 rounded-full hidden md:block"
+    onclick="this.nextElementSibling.scrollBy({ left: -350, behavior: 'smooth' })"
+  >
+    ‹
+  </button>
+
+  <div
+    class="carousel-container flex overflow-x-auto gap-6 py-4 px-1 carousel"
+    style="scroll-snap-type: x mandatory;"
+  >
+    {subcategories.map((sub) => (
+      <a
+        href={`/${lang}/categorii/${categorySlug}/${sub.slug}`}
+        class="min-w-[260px] max-w-[260px] bg-white rounded-xl shadow-card hover:shadow-lg transition-all overflow-hidden scroll-snap-align-start group"
+      >
+        <div class="h-40 relative overflow-hidden">
+          <img
+            src={sub.image}
+            alt={sub.name[lang]}
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+        </div>
+
+        <div class="p-5">
+          <h4 class="text-h4 font-semibold text-danube-dark mb-2">
+            {sub.name[lang]}
+          </h4>
+          <p class="text-sm text-danube-gray-dark line-clamp-3">
+            {sub.description[lang]}
+          </p>
+        </div>
+      </a>
+    ))}
+  </div>
+
+  <button type="button"
+    class="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md px-3 py-2 rounded-full hidden md:block"
+    onclick="this.previousElementSibling.scrollBy({ left: 350, behavior: 'smooth' })"
+  >
+    ›
+  </button>
+
+</div>

@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "hotel-mirage-self-service",
+    "title": {
+      "ro": "Hotel Mirage – Spălătorie Self-Service",
+      "bg": "Хотел Мираж – Self-Service пералня",
+      "hu": "Mirage Hotel – Self-Service mosoda",
+      "ua": "Готель Mirage – пральня самообслуговування"
+    },
+    "short": {
+      "ro": "Implementare Blue Wash pentru un hotel de 4 stele.",
+      "bg": "Blue Wash за хотел 4 звезди.",
+      "hu": "Blue Wash telepítése egy 4 csillagos hotelben.",
+      "ua": "Впровадження Blue Wash у 4-зірковому готелі."
+    },
+    "desc": {
+      "ro": "Hotelul Mirage a adoptat soluția Blue Wash pentru a reduce costurile operaționale și pentru a îmbunătăți experiența clienților...",
+      "bg": "Хотел Мираж използва Blue Wash за оптимизиране на разходите...",
+      "hu": "A Mirage Hotel a Blue Wash megoldást választotta a költségek csökkentésére...",
+      "ua": "Готель Mirage впровадив Blue Wash для зниження витрат..."
+    },
+    "image": "/images/case-studies/hotel-mirage/cover.jpg",
+    "gallery": [
+      "/images/case-studies/hotel-mirage/01.jpg",
+      "/images/case-studies/hotel-mirage/02.jpg",
+      "/images/case-studies/hotel-mirage/03.jpg"
+    ],
+    "solution_tags": ["blue-wash"]
+  },
+
+  {
+    "slug": "wet-cleaning-premium-boutique",
+    "title": {
+      "ro": "Curățătorie Premium – Wet Cleaning",
+      "bg": "Премиум химическо – Wet Cleaning",
+      "hu": "Prémium tisztító – Wet Cleaning",
+      "ua": "Преміум хімчистка – Wet Cleaning"
+    },
+    "short": {
+      "ro": "Implementarea Wet Cleaning într-un atelier premium de curățare.",
+      "bg": "Wet Cleaning за премиум ателие за почистване.",
+      "hu": "Wet Cleaning egy prémium tisztítóban.",
+      "ua": "Wet Cleaning у преміальному ательє прання."
+    },
+    "desc": {
+      "ro": "Atelierul a renunțat la solvenți toxici și a trecut complet pe sistemul ecologic Wet Cleaning...",
+      "bg": "Ателието преминава изцяло към екологичния Wet Cleaning...",
+      "hu": "A műhely teljesen átállt a környezetbarát Wet Cleaning rendszerre...",
+      "ua": "Ательє повністю перейшло на екологічний Wet Cleaning..."
+    },
+    "image": "/images/case-studies/wet-cleaning-premium/cover.jpg",
+    "gallery": [
+      "/images/case-studies/wet-cleaning-premium/01.jpg",
+      "/images/case-studies/wet-cleaning-premium/02.jpg"
+    ],
+    "solution_tags": ["wet-cleaning"]
+  }
+]

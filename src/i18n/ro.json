@@ -1,0 +1,84 @@
+{
+  "menu": {
+    "home": "Acasă",
+    "sectors": "Sectoare",
+    "products": "Produse",
+    "about": "Despre noi",
+    "contact": "Contact"
+  },
+  "buttons": {
+    "quote": "Solicită ofertă",
+    "viewProducts": "Vezi produsele",
+    "contactUs": "Contactează-ne"
+  },
+  "sections": {
+    "recommendedProducts": "Produse recomandate",
+    "sectorsTitle": "Sectoare de activitate",
+    "productsTitle": "Produse",
+    "subcategoriesTitle": "Subcategorii",
+    "heroTitle": "Performanță industrială, eficiență garantată.",
+    "heroSubtitle": "Echipamente Danube – soluții complete pentru spălătorii profesionale."
+  },
+  "cta": {
+  "title": "Descoperă echipamentele Danube",
+  "text": "Consultă gama completă de produse și contactează-ne pentru soluția potrivită afacerii tale.",
+  "button": "Contactează-ne"
+  },
+  "footer": {
+  "company": "Danube România",
+  "rights": "Toate drepturile rezervate.",
+  "nav": {
+    "home": "Acasă",
+    "sectors": "Sectoare",
+    "products": "Produse",
+    "about": "Despre noi",
+    "contact": "Contact"
+  }
+},
+  "messages": {
+    "noProducts": "Momentan nu există produse în această subcategorie."
+},
+  "contact": {
+  "title": "Contactează-ne",
+  "subtitle": "Suntem aici pentru a te ajuta.",
+  "fields": {
+    "h2": "Date de contact",
+    "h2-msg": "Trimite mesaj",
+    "name": "Nume și companie",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "message": "Mesaj",
+    "upload": "Atașament (opțional)",
+    "workHours": "Program de lucru",
+    "L-V": "Luni – Vineri: 08:30 – 17:30",
+    "W": "Weekend: Închis",
+    "placeholder": "Detaliază solicitarea ta (modele echipamente, denumiri produse, date tehnice etc.)"
+  },
+  "submit": "Trimite mesajul"
+},
+  "about": {
+  "title": "Despre noi",
+  "intro": "Danube este un brand francez fondat în 1947, specializat în soluții profesionale și industriale pentru spălătorii. În România, reprezentăm calitatea originală made in France.",
+  
+  "historyTitle": "Istoria noastră",
+  "historyText": "Creată în Franța, la Lyon, în 1947, Danube este un lider european în echipamente pentru spălătorii industriale. Cu peste 75 de ani de experiență, produsele noastre sunt prezente în peste 90 de țări.",
+
+  "missionTitle": "Misiunea noastră",
+  "missionText": "Oferim soluții eficiente, fiabile și economice, proiectate să optimizeze procesele de spălare, să reducă consumurile și să asigure durabilitate maximă.",
+
+  "whyTitle": "De ce să alegi Danube?",
+  "whyText": "Soluțiile noastre sunt gândite pentru performanță, calitate și siguranță, fiind preferate în hoteluri, spitale, centre medicale, industrie și alte domenii cu cerințe stricte.",
+  "why1": "Experiență globală",
+  "why1text": "Brand prezent în peste 90 de țări și recunoscut internațional.",
+  "why2": "Fabricat în Franța",
+  "why2text": "Echipamente proiectate și produse în Uniunea Europeană.",
+  "why3": "Inovație continuă",
+  "why3text": "Tehnologie avansată, eficiență energetică și fiabilitate ridicată.",
+
+  "ecoTitle": "Responsabilitate ecologică",
+  "ecoText": "Danube reduce consumul de apă, energie și detergenți prin tehnologii moderne, contribuind la sustenabilitate și protejarea mediului.",
+
+  "romaniaTitle": "Danube România",
+  "romaniaText": "Oferim consultanță, instalare, service autorizat și piese de schimb. Suntem partenerul tău complet pentru echipamente industriale profesionale."
+}
+}

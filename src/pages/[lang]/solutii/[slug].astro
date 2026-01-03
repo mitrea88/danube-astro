@@ -1,0 +1,198 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Header from "../../../components/Header.astro";
+import Footer from "../../../components/Footer.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+
+// SLUG-URI
+import slugs from "../../../data/solutiiSlugs.json";
+
+// LIMBI
+import roSol from "../../../data/solutii/solutii.ro.json";
+import bgSol from "../../../data/solutii/solutii.bg.json";
+import huSol from "../../../data/solutii/solutii.hu.json";
+import uaSol from "../../../data/solutii/solutii.ua.json";
+
+import caseStudies from "../../../data/case-studies.json";
+
+// Importăm TOATE produsele din toate subcategoriile
+const productsModules = import.meta.glob("../../../data/products/*.json", { eager: true });
+let allProducts = [];
+for (const mod of Object.values(productsModules)) {
+  allProducts = allProducts.concat(mod.default);
+}
+
+const LANG_MAP = { ro: roSol, bg: bgSol, hu: huSol, ua: uaSol };
+
+export async function getStaticPaths() {
+  const SUPPORTED_LANGS = ["ro", "bg", "hu", "ua"];
+  const paths = [];
+
+  for (const lang of SUPPORTED_LANGS) {
+    for (const slug of slugs) {
+      paths.push({ params: { lang, slug } });
+    }
+  }
+
+  return paths;
+}
+
+const { lang, slug } = Astro.params;
+const solutii = LANG_MAP[lang];
+const sol = solutii[slug];
+
+if (!sol) {
+  throw new Error(`Solutia "${slug}" nu există în solutii.${lang}.json`);
+}
+
+// SELECTARE PRODUSE RECOMANDATE
+const recommendedProducts = allProducts.filter(p =>
+  p.solutions?.includes(slug)
+);
+
+// SELECTARE STUDII DE CAZ
+const relevantCaseStudies = caseStudies.filter(cs =>
+  cs.tags?.some(tag => sol.case_study_tags?.includes(tag))
+);
+---
+
+<BaseLayout>
+  <Header lang={lang} />
+
+  <Breadcrumbs
+    items={[
+      { label: "Acasă", href: `/${lang}/` },
+      { label: solutii.title, href: `/${lang}/solutii` },
+      { label: sol.name }
+    ]}
+  />
+
+  <!-- 🔵 HERO IMAGE ONLY -->
+<section class="relative w-full h-[400px] md:h-[520px] rounded-2xl overflow-hidden shadow-xl">
+  
+  <img 
+    src={sol.hero} 
+    class="w-full h-full object-cover" 
+    alt={sol.name} 
+    loading="eager"
+  />
+
+  <div class="absolute inset-0 bg-black/40 flex items-center justify-center px-6">
+    <h1 class="text-4xl md:text-5xl text-white font-bold text-center drop-shadow-lg">
+      {sol.name}
+    </h1>
+  </div>
+
+</section>
+
+  <main class="max-w-5xl mx-auto px-6 py-16">
+
+    <!-- 🔵 TEXT PRINCIPAL -->
+    <p class="text-lg mb-12 leading-relaxed text-gray-800">
+      {sol.long}
+    </p>
+
+    <!-- 🔵 AVANTAJE -->
+    <section class="mb-16">
+      <h2 class="text-3xl font-bold mb-6">Avantaje</h2>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {sol.benefits.map(b => (
+          <li class="bg-danube-light p-4 rounded-xl shadow text-lg">{b}</li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- 🔵 CUI SE ADRESEAZĂ -->
+    {sol.audience && (
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold mb-6">Cui se adresează</h2>
+        <ul class="list-disc list-inside space-y-2 text-lg">
+          {sol.audience.map(a => <li>{a}</li>)}
+        </ul>
+      </section>
+    )}
+
+    <!-- 🔵 DEPENDENȚE -->
+    {sol.requirements && (
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold mb-6">Cerințe & Dependențe</h2>
+
+        <div class="bg-gray-50 rounded-2xl p-6 space-y-3 text-lg shadow">
+          {sol.requirements.water && <p><strong>Apă:</strong> {sol.requirements.water}</p>}
+          {sol.requirements.electric && <p><strong>Electric:</strong> {sol.requirements.electric}</p>}
+          {sol.requirements.drain && <p><strong>Scurgere:</strong> {sol.requirements.drain}</p>}
+          {sol.requirements.space && <p><strong>Spațiu:</strong> {sol.requirements.space}</p>}
+        </div>
+      </section>
+    )}
+
+    <!-- 🔵 ECHIPAMENTE RECOMANDATE -->
+    {recommendedProducts.length > 0 && (
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold mb-8">Echipamente recomandate</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {recommendedProducts.map(p => (
+            <a href={`/${lang}/produse/.../${p.slug}`} class="block p-4 bg-white shadow rounded-xl hover:shadow-lg transition">
+              <img src={p.images[0]} class="w-full h-48 object-contain rounded" />
+              <h3 class="text-xl font-semibold mt-4">{p.name[lang]}</h3>
+              <p class="text-gray-600 mt-1 text-sm">{p.shortDesc[lang]}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- 🔵 STUDII DE CAZ -->
+    {relevantCaseStudies.length > 0 && (
+      <section class="mb-16">
+        <h2 class="text-3xl font-bold mb-8">Studii de caz</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {relevantCaseStudies.map(cs => (
+            <a href={`/${lang}/studii-de-caz/${cs.slug}`} class="block bg-white shadow rounded-xl hover:shadow-lg transition">
+              <img src={cs.image} class="w-full h-48 object-cover rounded-t-xl" />
+              <div class="p-4">
+                <h3 class="text-xl font-semibold">{cs.title}</h3>
+                <p class="text-gray-600 mt-2 text-sm">{cs.desc}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- 🔵 GALERIE SLIDER -->
+    <section class="mt-20">
+      <h2 class="text-3xl font-bold mb-6">Galerie foto</h2>
+
+      <div id="sol-gallery" class="flex gap-4 overflow-x-auto snap-x pb-4">
+        {sol.images.map(img => (
+          <img src={img} class="w-72 h-48 object-cover rounded-xl snap-center cursor-pointer shadow"
+               onclick={`openFull('${img}')`} />
+        ))}
+      </div>
+    </section>
+
+  </main>
+
+  <Footer lang={lang} />
+
+  <!-- Fullscreen image -->
+  <div id="fullscreen" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-[2000]">
+    <img id="fs-img" src="" class="max-w-[90%] max-h-[90%] rounded-xl shadow-2xl" />
+  </div>
+
+  <script>
+    function openFull(src) {
+      const fs = document.getElementById("fullscreen");
+      const img = document.getElementById("fs-img");
+      img.src = src;
+      fs.classList.remove("hidden");
+    }
+    document.getElementById("fullscreen").addEventListener("click", () => {
+      document.getElementById("fullscreen").classList.add("hidden");
+    });
+  </script>
+
+</BaseLayout>

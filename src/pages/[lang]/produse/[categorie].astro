@@ -1,0 +1,95 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Header from "../../../components/Header.astro";
+import Footer from "../../../components/Footer.astro";
+import products from "../../../data/products.json";
+import categories from "../../../data/categories.json";
+import featured from "../../../data/featured.json";
+import { t } from "../../../utils/i18n.js";
+
+type Lang = "ro" | "bg" | "hu" | "ua";
+type CategorySlug = keyof typeof featured;
+
+export function getStaticPaths() {
+  const langs: Lang[] = ["ro","bg","hu","ua"];
+  return langs.flatMap(lang =>
+    categories.map(cat => ({
+      params: { lang, categorie: cat.slug }
+    }))
+  );
+}
+
+const { lang, categorie } = Astro.params;
+const safeLang = (lang || "ro") as Lang;
+
+const category = categories.find(c => c.slug === categorie);
+if (!category) return Astro.redirect(`/${safeLang}/produse`);
+
+const subcats = category.subcategories || [];
+
+// 🟦 FIX EROARE TS AICI
+const catKey = categorie as CategorySlug;
+const featuredSlugs = featured[catKey] || [];
+
+const featuredProducts = products
+  .filter(p => featuredSlugs.includes(p.slug))
+  .slice(0, 2);
+---
+<BaseLayout lang={safeLang}>
+  <Header lang={safeLang} />
+
+  <main>
+    <section class="relative bg-danube-dark text-white py-24">
+      <h1 class="text-display font-bold text-center">
+        {category.name[safeLang]}
+      </h1>
+    </section>
+
+    {featuredProducts.length > 0 && (
+      <section class="container py-20">
+        <h2 class="text-h2 text-center mb-12">
+          ⭐ Produse Recomandate
+        </h2>
+
+        <div class="grid sm:grid-cols-2 gap-10">
+          {featuredProducts.map(p => (
+            <a
+              href={`/${safeLang}/produse/${categorie}/${p.subcategory}/${p.slug}`}
+              class="block bg-white rounded-xl shadow-card overflow-hidden"
+            >
+              <img src={p.image} class="h-56 w-full object-cover" />
+              <div class="p-6">
+                <h3 class="text-h4 font-semibold">{p.name[safeLang]}</h3>
+                <p class="text-sm">{p.shortDesc[safeLang]}</p>
+                <p class="text-danube-blue font-bold mt-2">{p.price}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="container pb-20">
+      <h2 class="text-h2 text-center mb-12">
+  {t(safeLang, "sections.subcategoriesTitle")}
+</h2>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        {subcats.map(sub => (
+          <a
+            href={`/${safeLang}/produse/${categorie}/${sub.slug}`}
+            class="block bg-white rounded-xl shadow-card overflow-hidden"
+          >
+            <img src={sub.image} class="h-56 w-full object-cover" />
+            <div class="p-6">
+              <h3 class="text-h4 font-semibold">{sub.name[safeLang]}</h3>
+              <p class="text-sm">{sub.description?.[safeLang]}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  </main>
+
+  <Footer lang={safeLang} />
+</BaseLayout>

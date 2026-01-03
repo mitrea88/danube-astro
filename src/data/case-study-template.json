@@ -1,0 +1,27 @@
+{
+  "slug": "XXXX-slug",
+  "title": {
+    "ro": "Titlul în română",
+    "bg": "Заглавие на български",
+    "hu": "Magyar cím",
+    "ua": "Українська назва"
+  },
+  "short": {
+    "ro": "Descriere scurtă în română.",
+    "bg": "Кратко описание на български.",
+    "hu": "Rövid leírás magyarul.",
+    "ua": "Короткий опис українською."
+  },
+  "desc": {
+    "ro": "Descriere lungă a studiului de caz în română...",
+    "bg": "Подробно описание...",
+    "hu": "Részletes leírás...",
+    "ua": "Детальний опис..."
+  },
+  "image": "/images/case-studies/XXXX/cover.jpg",
+  "gallery": [
+    "/images/case-studies/XXXX/01.jpg",
+    "/images/case-studies/XXXX/02.jpg"
+  ],
+  "solution_tags": ["blue-wash", "clean-rooms"]
+}
